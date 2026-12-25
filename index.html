@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>俠道設定集</title>
+<meta name="claude:search" content="武俠放置遊戲《俠 ╳ 道》的設定集。收錄主線劇情、角色、門派、武學、查案、玩法與待決事項，可搜尋，並附各頁 Markdown 原文。以斷橋山水場景開場，左側為章節目錄。遊戲設定書、世界觀 wiki。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#15191a);--ink:light-dark(#1d2322,#e9e6dd);--soft:light-dark(#5d6462,#a5aaa4);--line:light-dark(#d9d8d1,#343b3b);--red:light-dark(#a92d1f,#f08c78);--wash:light-dark(#f0efe9,#1e2424);--wood:#1b2322}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,.name{font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;font-weight:700;line-height:1.3;text-wrap:balance}
+a{color:var(--red);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.top{position:sticky;top:0;z-index:3;display:flex;gap:16px;align-items:center;justify-content:space-between;padding:8px max(4vw,16px);background:var(--wood);color:#f3efe4}
+.name{color:inherit;text-decoration:none;font-size:21px;white-space:nowrap}
+input{width:min(320px,100%);height:44px;padding:0 14px;border:1px solid #62706c;border-radius:4px;background:#2a3432;color:#f3efe4;font:16px/1 inherit;font-family:inherit}
+input::placeholder{color:#b9c0b8}
+.hero{height:clamp(250px,40vw,430px);display:flex;align-items:end;background:linear-gradient(#0000 35%,#10171699 62%,#101716f2),url(hero.jpg) 50% 0/cover;color:#fff;padding:0 max(4vw,16px) 28px}
+.hero h1{margin:0;font-size:clamp(34px,5vw,52px);line-height:1.1}
+.hero p{margin:10px 0 0;max-width:42em;line-height:1.6}
+.hero a{color:#fff}
+.wrap{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(24px,5vw,72px);max-width:1240px;margin:auto;padding:32px max(4vw,16px) 64px}
+nav{position:sticky;top:92px;align-self:start;display:grid}
+nav a{padding:8px 12px;color:var(--ink);text-decoration:none;border-radius:4px}
+nav a:hover{background:var(--wash)}
+nav a[aria-current]{background:var(--red);color:var(--bg);font-weight:600}
+article{margin-bottom:64px}
+.js article{display:none;margin:0}.js article.on{display:block}
+article h1{font-size:36px;margin:0 0 8px}.js #home>h1,.js #home>h1+p{display:none}
+article h2{font-size:25px;margin:44px 0 12px;scroll-margin-top:76px}
+article h3{font-size:20px;margin:30px 0 8px}
+article>p,article>ul,article>ol,blockquote{max-width:44em}
+li{margin:5px 0}
+article>h1+p{font-size:15px;color:var(--soft);margin-top:0}
+blockquote{margin:16px 0;padding:18px 22px;background:var(--wash);font-size:19px}
+code{font:.88em ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+pre{overflow-x:auto;padding:14px;background:var(--wash)}
+.tag{display:inline-block;padding:1px 9px;border-radius:3px;font:600 14px/1.7 "PingFang TC","Noto Sans TC",sans-serif;vertical-align:.12em}
+.fixed{background:light-dark(#a92d1f,#8f3527);color:#fff}
+.draft{border:1px dashed light-dark(#8a6414,#d9b45c);color:light-dark(#77540c,#e6c676)}
+.now{background:light-dark(#33413e,#45544f);color:#fff}
+.open{color:var(--red);font-weight:600;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px;line-height:1.7}
+th,td{padding:10px 14px 10px 0;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}
+th{border-bottom:2px solid var(--ink);white-space:nowrap}
+td:first-child{font-weight:600;min-width:5.2em}
+:target:is(tr),.hit{background:light-dark(#f8e3b8,#4d4023)}
+.raw{margin-top:36px;font-size:15px}
+#found{display:none}.finding #found{display:block}.finding article,.finding .hero{display:none!important}
+#found a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.6}
+#found a:hover{background:var(--wash)}#found small{display:block;color:var(--red);font-size:14px}
+mark{background:light-dark(#f4cf82,#7a601f);color:inherit}
+footer{background:var(--wood);color:#e8e5da;padding:36px max(4vw,16px) 48px}
+footer div{max-width:1176px;margin:auto}footer a{color:#ffc9a8}
+footer h2{margin:0 0 6px;font-size:22px}footer p{margin:0 0 12px;max-width:44em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:2px 24px;font-size:15px}
+@media(max-width:860px){
+.wrap{display:block;padding-top:0}
+nav{top:60px;z-index:2;display:flex;overflow-x:auto;margin:0 calc(-1*max(4vw,16px)) 24px;padding:8px max(4vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+nav a{flex:none;padding:8px 12px}
+html{scroll-padding-top:136px}article h2,tr[id]{scroll-margin-top:136px}
+}
+@media(max-width:700px){
+thead{display:none}table,tbody{display:block}table{border-top:2px solid var(--ink)}
+tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+td{display:grid;grid-template-columns:6em minmax(0,1fr);gap:10px;border:0;padding:3px 0}
+td::before{content:attr(data-l);color:var(--soft);font-weight:400}
+td:first-child{display:block;font-size:17px}td:first-child::before{content:none}td:empty{display:none}
+article h1{font-size:32px}
+}
+@media print{.top,nav,footer,.raw{display:none}.js article{display:block}}
+</style>
+</head>
+<body>
+<header class="top"><a class="name" href="#home">俠 ╳ 道</a><input id="search" type="search" placeholder="搜尋設定" aria-label="搜尋設定"></header>
+<section class="hero"><div><h1>設定集</h1><p>以更強大的武力推翻武學階級，只會創造新的階級。</p><p><a href="#decisions">15 項等待決定，9 處設定與遊戲不一致</a></p></div></section>
+<div class="wrap">
+<nav aria-label="章節"><a href="#home">開始閱讀</a><a href="#story">主線劇情</a><a href="#characters">角色</a><a href="#sects">門派</a><a href="#martial-arts">武學</a><a href="#cases">查案</a><a href="#gameplay">玩法</a><a href="#systems">現行系統</a><a href="#direction">開發方向</a><a href="#decisions">待決事項</a></nav>
+<main>
+<section id="found" aria-live="polite"></section>
+<article id="home" data-title="開始閱讀"><h1>設定集</h1>
+<p><a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/README.md" target="_blank" rel="noopener">專案入口</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/AGENTS.md" target="_blank" rel="noopener">協作規則</a></p>
+<p>《俠 ╳ 道》的世界觀、劇情、角色與玩法設定，供所有 agent 與協作者共用。遊戲程式怎麼運作，看根目錄的文件；這裡說明設計者想做成什麼。</p>
+<h2 id="home-1">要做什麼，先讀哪份</h2>
+<table><thead><tr><th>工作</th><th>文件</th><th>對應工作包</th></tr></thead><tbody><tr><td data-l="工作">主線、對話、CG、結局</td><td data-l="文件"><a href="#story">主線劇情</a></td><td data-l="對應工作包">世界劇情</td></tr><tr><td data-l="工作">同行俠士、立繪、羈絆</td><td data-l="文件"><a href="#characters">角色</a></td><td data-l="對應工作包">世界劇情、介面手機</td></tr><tr><td data-l="工作">門派、切磋、勢力關係</td><td data-l="文件"><a href="#sects">門派</a></td><td data-l="對應工作包">世界劇情、戰鬥武學</td></tr><tr><td data-l="工作">招式、內功、兵器</td><td data-l="文件"><a href="#martial-arts">武學</a></td><td data-l="對應工作包">戰鬥武學、設計資料</td></tr><tr><td data-l="工作">案件、線索、指認</td><td data-l="文件"><a href="#cases">查案</a></td><td data-l="對應工作包">世界劇情</td></tr><tr><td data-l="工作">委託、裝備、幫會、社交、收費</td><td data-l="文件"><a href="#gameplay">玩法</a></td><td data-l="對應工作包">裝備經濟、帳號社交</td></tr><tr><td data-l="工作">命盤、銘刻、奇遇如何運作</td><td data-l="文件"><a href="#systems">現行系統</a></td><td data-l="對應工作包">裝備經濟、戰鬥武學</td></tr><tr><td data-l="工作">先做什麼、不做什麼</td><td data-l="文件"><a href="#direction">開發方向</a></td><td data-l="對應工作包">全部</td></tr><tr><td data-l="工作">還沒定案或互相衝突的事</td><td data-l="文件"><a href="#decisions">待決事項</a></td><td data-l="對應工作包">全部</td></tr></tbody></table>
+<p>工作包定義在 <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/MODULES.md" target="_blank" rel="noopener">模組分工</a>。</p>
+<h2 id="home-2">標記</h2>
+<table><thead><tr><th>標記</th><th>意思</th><th>agent 可以做什麼</th></tr></thead><tbody><tr><td data-l="標記"><span class="tag fixed">既定</span></td><td data-l="意思">設計者給的設定</td><td data-l="agent 可以做什麼">照做，不自行改寫</td></tr><tr><td data-l="標記"><span class="tag draft">提案</span></td><td data-l="意思">AI 研擬，設計者尚未同意</td><td data-l="agent 可以做什麼">可引用討論，實作前先取得設計者同意</td></tr><tr><td data-l="標記"><span class="tag now">現況</span></td><td data-l="意思">目前程式的實際行為</td><td data-l="agent 可以做什麼">當作起點。數值尚未定案</td></tr></tbody></table>
+<p>「既定」代表方向已決定，不代表遊戲已做出來。各文件會寫明實作狀態。</p>
+<h2 id="home-3">衝突時聽誰的</h2>
+<ol><li>設計者在當次任務的最新指示</li><li><a href="#decisions">待決事項</a> 裡已填寫的決定</li><li>本資料夾的「既定」</li><li>根目錄文件的「設計」與「規劃」</li><li>本資料夾的「提案」</li></ol>
+<p>「現況」只說明程式現在怎麼做。它和「既定」不同時，先查 <a href="#decisions-4">待決事項的落差表</a>；沒列到就補進表中並詢問設計者，不要順手改掉任何一邊。</p>
+<h2 id="home-4">更新方式</h2>
+<ol><li>設定改動走獨立分支，一次只改一個主題。</li><li>設計者決定後，在 DECISIONS.md 填寫決定與日期，同時把對應段落的「提案」改成「既定」。</li><li>功能完成並合併後，更新該段的實作狀態，並同步根目錄相關文件。</li><li>用編號指稱事項，例如「依 <a href="#d-03">D-03</a> 實作」。編號不重複使用。</li><li>網頁由 <code>site/build.cjs</code> 讀取這些 md 產生，不要直接改產生的網頁。這裡的內容會公開上網，不要寫入帳號、金鑰或個人資料。新增 md 會自動加入目錄。連結失效時建置會停止並指出位置。</li><li>其他工具裡的整理頁都是快照。以這裡為準，新想法請帶回這裡。</li></ol>
+<h2 id="home-5">來源</h2>
+<p>整理自設計者的 Muse「武俠遊戲整理空間」，擷取日期 2026-12-25。該頁彙整了 2026-12-19 至 12-25 的設定，並註明不會自動同步。「現況」已對照提交 <code>b5eefef</code> 的程式與 data.json。</p><p class="raw"><a href="md/README.md">看這頁的 md 原文</a></p></article>
+<article id="story" data-title="主線劇情"><h1>主線劇情</h1>
+<p><a href="#home">設定集</a> · <a href="#characters">角色</a> · <a href="#cases">查案</a></p>
+<p><strong>含完整劇透。</strong> 對玩家顯示的文字不得提早揭露「真相」一節。</p>
+<p>實作狀態：尚未製作。遊戲目前只有區域探索、支線與首領信物，沒有本頁的主線。</p>
+<h2 id="story-1">核心主題 <span class="tag fixed">既定</span> </h2>
+<blockquote>以更強大的武力推翻武學階級，只會創造新的階級。</blockquote>
+<p>這是沈清塵的信念，也是整款遊戲的主軸。</p>
+<h2 id="story-2">遊戲形式 <span class="tag fixed">既定</span> </h2>
+<ul><li>放置武俠遊戲。戰鬥自動進行，玩家自行探索地圖，觸發遊記主線事件。</li><li>玩家與兩名俠士同行。同行提升友好度，解鎖劇情、立繪與互動。</li><li>主線以對話和 CG 呈現。遇到武學盜竊或兇殺案時，玩家調查現場並指認兇手。失敗會看到小型 Bad End，成功則繼續主線。</li><li>探索由玩家決策，普通戰鬥可自動化，重要戰鬥可戰術介入。</li><li>個人進度不依賴社交。社交提供合作、交流與展示。</li></ul>
+<h2 id="story-3">故事 <span class="tag fixed">既定</span> </h2>
+<p><strong>下山之前</strong>　主角是孤兒，由師父在深山養大。師父教他武功，常分享遊歷江湖的見聞，卻嚴禁他下山。某天，師父突然要他去附近村落買酒，打算傳授畢生絕學，並說出他的身世。主角回來時，師父已經遇害。現場留下一枚令牌，致命的是陌生武學。主角立誓找出兇手，但必須先見識各派武學，才能辨認那門功夫。</p>
+<p><strong>初入江湖</strong>　主角遇到的山賊會使某門派的刀法，卻顯然不是該派弟子。名門正派的夥伴也因他的劍法，誤認他屬於某個門派。主角這才知道門派武學通常不外傳，而師父教的心法能讓他快速學會各種武學。</p>
+<p><strong>循遊記而行</strong>　主角依遊記走訪各地，尋找武學殘卷，並帶著令牌向客棧打聽。後來有人找上門，希望主角協助振興門派，對方則能從殘卷推演武學，幫他復仇。兩人因此合作。</p>
+<p><strong>舊案</strong>　數十年前，各大門派的秘笈與藏書閣遭竊，部分絕學失傳。名門為保顏面選擇隱瞞，直到事態擴大，在武林盟交換情報後才震動江湖。眾人懷疑武癡沈清塵，因為他過目不忘，又能輕易拆解招式。各派邀戰，決戰七夜後，沈清塵從此消失，結果無人知曉。散家認為，他戰勝就是偷書賊，戰敗就會喪命；名門只是在找出氣的對象和替罪羔羊。</p>
+<h2 id="story-4">真相 <span class="tag fixed">既定，劇透</span> </h2>
+<ul><li>主角的師父就是沈清塵，化名沐南塵。他把走過的地方寫入遊記，將武學感悟藏在天地大道之中。</li><li>真正的偷書賊是<strong>天隱門門主</strong>。他的體質無法凝聚內力，於是遍尋適合自己的內功與武學。他仰慕遊記作者，把所盜秘笈的關鍵殘卷藏在遊記所到之處，等待有志之士。得知沈清塵遇害後，他決心找出並制裁兇手，也對沈清塵的養子心懷愧疚。</li><li><strong>殺師勢力</strong>同樣在尋找殘卷。成員包括遭誣陷的弟子、因出身低微無法習武的人、受門派長老欺壓的俠士，以及真正違反門規的亡命之徒。他們想研發天下第一武學，推翻宗門建立的階級制度。逼問遊記與秘笈下落未果後，他們殺害了沈清塵。</li></ul>
+<h2 id="story-5">尚未揭露</h2>
+<p>主角身世見 <a href="#d-10">D-10</a>，令牌來歷見 <a href="#d-11">D-11</a>。決定前不要自行補寫答案。</p><p class="raw"><a href="md/STORY.md">看這頁的 md 原文</a></p></article>
+<article id="characters" data-title="角色"><h1>角色</h1>
+<p><a href="#home">設定集</a> · <a href="#story">主線</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ART_DIRECTION.md" target="_blank" rel="noopener">美術方向</a></p>
+<p>實作狀態：遊戲固定由主角、晏清辭、趙晚晴三人同行。其他角色、角色入隊與羈絆劇情尚未製作。</p>
+<h2 id="characters-1">人物 <span class="tag fixed">既定</span> 與羈絆核心 <span class="tag draft">提案</span> </h2>
+<table><thead><tr><th>角色</th><th>預設武器</th><th>既定設定</th><th>羈絆核心提案</th></tr></thead><tbody><tr><td data-l="角色">主角（玩家命名）</td><td data-l="預設武器">未指定</td><td data-l="既定設定">沐南塵的養子，沐南塵即沈清塵。為尋找殺師仇人而下山，會一套能快速習得各種武學的心法</td><td data-l="羈絆核心提案">無</td></tr><tr><td data-l="角色">蘇珞</td><td data-l="預設武器">手甲</td><td data-l="既定設定">研究陣法與機關。身形嬌小，雙馬尾，非常傲氣，動不動就要主角交出銅錢</td><td data-l="羈絆核心提案">銅錢是研究經費，也是安全感。傲氣掩飾不被認可。走夥伴或兄妹情誼，不走戀愛</td></tr><tr><td data-l="角色">令狐霏</td><td data-l="預設武器">劍</td><td data-l="既定設定">一柄劍，一襲白衣。高冷的大師姊，不苟言笑，待人淡漠而保持距離</td><td data-l="羈絆核心提案">淡漠是自保。從糾正劍招、沉默共茶，到主動邀請同行</td></tr><tr><td data-l="角色">晏清辭</td><td data-l="預設武器">暗器</td><td data-l="既定設定">沉默寡言，聯絡主角並提議協助門派復興。真實身分是天隱門門徒，<strong>劇情揭露前不得透露</strong></td><td data-l="羈絆核心提案">利用與真心。揭露前欲言又止，之後面對原諒與自我選擇</td></tr><tr><td data-l="角色">方燕</td><td data-l="預設武器">未設定</td><td data-l="既定設定">武器與性格未定，見 <a href="#d-01">D-01</a></td><td data-l="羈絆核心提案">市井情報與人情帳。只信銀錢的人，最後無償站隊</td></tr><tr><td data-l="角色">秦烈</td><td data-l="預設武器">長刀</td><td data-l="既定設定">直爽的大哥</td><td data-l="羈絆核心提案">義氣與舊傷，不願談起的過去</td></tr><tr><td data-l="角色">夏千嵐</td><td data-l="預設武器">槍</td><td data-l="既定設定">因仗義助人違反門規，被逐出名門世家的少女。一身玄衣，不喜繁文縟節</td><td data-l="羈絆核心提案">被逐出後仍渴望認可，學會以自己的「義」立身</td></tr><tr><td data-l="角色">慕容清秋</td><td data-l="預設武器">劍</td><td data-l="既定設定">華山派二弟子，一身正氣。初遇時讓主角察覺名門武學有門內傳承的傳統，當時尚無契機入隊</td><td data-l="羈絆核心提案">正氣與門規衝突。發現名門隱瞞失竊並誣陷他人後，公開站到主角身邊</td></tr><tr><td data-l="角色">趙晚晴</td><td data-l="預設武器">千機傘</td><td data-l="既定設定">走遍天下，想解救雙親身上的毒，因此與主角同行。一身清藍，平等關照身邊所有人</td><td data-l="羈絆核心提案">救雙親與救天下人的取捨。關照所有人，卻忽略自己</td></tr></tbody></table>
+<h2 id="characters-2">與現況的對照</h2>
+<ul><li>主角預設名為沈行舟。遊戲可改名，劇情文字請用玩家名稱，不要寫死。</li><li>晏清辭在遊戲中預設拿長槍，既定設定是暗器，見 <a href="#g-01">G-01</a>。</li><li>根目錄舊文件稱「秦烈」為歷史舊名。現在秦烈是獨立角色，見 <a href="#g-02">G-02</a>。</li></ul>
+<h2 id="characters-3">出場與羈絆安排 <span class="tag draft">提案，<a href="#d-06">D-06</a></span> </h2>
+<ul><li>主線出場不等於入隊。先讓玩家記住人，隔一至數章再同行。</li><li>羈絆劇情不能獨占主線關鍵真相。身分揭露須以主線進度上鎖，例如晏清辭。</li><li>友好度主要來自同行時間，包含離線時間。不衰減，沒有嫉妒或排他鎖定，鼓勵輪換兩名同行者。</li><li>每人五階：初識、同行、信任、心結、知己。第三、五階提供立繪差分或 CG。</li><li>放置玩法可加入離線歸來的迎接台詞、地點共鳴短劇情，以及特定雙人組合的對話。</li></ul>
+<p>建議順序：</p>
+<ol><li>序章：主角獨行</li><li>第一章：慕容清秋先出場但不入隊，秦烈、趙晚晴成為最初兩名同行者</li><li>機關遺跡：蘇珞入隊</li><li>客棧令牌事件：方燕登場，晏清辭現身並入隊</li><li>中期：夏千嵐入隊</li><li>中後期：令狐霏入隊</li><li>後期：慕容清秋在華山派事件後正式入隊</li></ol><p class="raw"><a href="md/CHARACTERS.md">看這頁的 md 原文</a></p></article>
+<article id="sects" data-title="門派"><h1>門派</h1>
+<p><a href="#home">設定集</a> · <a href="#martial-arts">武學</a> · <a href="#story">主線</a></p>
+<p>實作狀態：尚未製作。遊戲現有的「門派」頁籤不含本頁內容。</p>
+<h2 id="sects-1">門派的作用 <span class="tag fixed">既定</span> </h2>
+<ul><li>門派負責武學傳承，幫會負責玩家社群。</li><li>主線到一定進度後解鎖改良武學。玩家可消耗每週幫會活動的資源，解鎖改良套路。單人途徑見 <a href="#d-04">D-04</a>。</li><li>俠客切磋是一對一武學戰鬥。攻擊時熟練度提升特別快，勝利可得對方的武學殘卷，每日最多 3 次。切磋適用正派武學。</li><li>天隱門協助推演失傳或殘缺武學。正式門派提供既有武學的正統傳承與改良套路。</li></ul>
+<h2 id="sects-2">江湖門派名單 <span class="tag fixed">既定，2026-12-24</span> </h2>
+<p>共 19 個。空白代表尚未設定，不要自行補成既定內容。</p>
+<table><thead><tr><th>門派</th><th>分類</th><th>武學</th><th>五行</th><th>內功</th><th>設定</th></tr></thead><tbody><tr><td data-l="門派">華山派</td><td data-l="分類">正派名家</td><td data-l="武學">劍法</td><td data-l="五行">木</td><td data-l="內功">太陰</td><td data-l="設定">慕容清秋所屬</td></tr><tr><td data-l="門派">武當</td><td data-l="分類">正派名家</td><td data-l="武學">劍、拳法</td><td data-l="五行">水</td><td data-l="內功">太極</td><td data-l="設定">以柔克剛。當年沒有參與圍剿沈清塵，知道七夜決戰的真相</td></tr><tr><td data-l="門派">少林</td><td data-l="分類">正派名家</td><td data-l="武學">長棍、掌法</td><td data-l="五行">土</td><td data-l="內功">太陽</td><td data-l="設定">防禦反擊。武林盟領袖，當年主張隱瞞失竊，階級最森嚴</td></tr><tr><td data-l="門派">玄武門</td><td data-l="分類">正派名家</td><td data-l="武學">長槍</td><td data-l="五行">火</td><td data-l="內功">太陽</td><td data-l="設定">軍旅世家，夏千嵐被逐出的名門</td></tr><tr><td data-l="門派">丐幫</td><td data-l="分類">正派名家</td><td data-l="武學">長棍、拳法</td><td data-l="五行"></td><td data-l="內功">太陽</td><td data-l="設定">消息最靈通</td></tr><tr><td data-l="門派">峨嵋</td><td data-l="分類">正派名家</td><td data-l="武學">劍、掌法</td><td data-l="五行">木</td><td data-l="內功">太陰</td><td data-l="設定"></td></tr><tr><td data-l="門派">嵩山派</td><td data-l="分類">正派名家</td><td data-l="武學">刀法</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定"></td></tr><tr><td data-l="門派">唐門</td><td data-l="分類">名家，中立</td><td data-l="武學">暗器、弩</td><td data-l="五行">金</td><td data-l="內功"></td><td data-l="設定"></td></tr><tr><td data-l="門派">巡夜司</td><td data-l="分類">江湖門派</td><td data-l="武學">槍法</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">朝廷鷹犬</td></tr><tr><td data-l="門派">迷蝶谷</td><td data-l="分類">江湖門派</td><td data-l="武學">針、傘</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">收容被逐出女子的毒派</td></tr><tr><td data-l="門派">萬獸山莊</td><td data-l="分類">江湖門派</td><td data-l="武學">寵物攻擊</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">用飼養的寵物攻擊</td></tr><tr><td data-l="門派">焚天教</td><td data-l="分類">江湖門派</td><td data-l="武學">暗器、刀法</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">飢荒中成立、遭圍剿的信仰。扣血高爆流派</td></tr><tr><td data-l="門派">長刀門</td><td data-l="分類">江湖門派</td><td data-l="武學">長刀</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">吸血長刀</td></tr><tr><td data-l="門派">浮煙閣</td><td data-l="分類">江湖門派</td><td data-l="武學">暗器</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">殺手組織</td></tr><tr><td data-l="門派">千機閣</td><td data-l="分類">江湖門派</td><td data-l="武學">千機傘、手甲</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">蘇珞的機關術與此有關。晏清辭的暗器手法和他們不同</td></tr><tr><td data-l="門派">黑水幫</td><td data-l="分類">江湖門派</td><td data-l="武學"></td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">漕運私鹽，護送委託的對手</td></tr><tr><td data-l="門派">蓬萊門</td><td data-l="分類">江湖門派</td><td data-l="武學">傘、扇</td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定"></td></tr><tr><td data-l="門派">絕才客棧</td><td data-l="分類">江湖門派</td><td data-l="武學"></td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">盜墓黑市</td></tr><tr><td data-l="門派">回春谷</td><td data-l="分類">既定門派，非正派名家</td><td data-l="武學"></td><td data-l="五行"></td><td data-l="內功"></td><td data-l="設定">保留門派</td></tr></tbody></table>
+<p><strong>天隱門</strong>不在這份名單中，但屬於主線既定設定，也不是正派名家。</p>
+<h2 id="sects-3">補充細節 <span class="tag draft">提案</span> </h2>
+<p>門派名單與分類以上表為準。</p>
+<table><thead><tr><th>門派</th><th>提案內容</th></tr></thead><tbody><tr><td data-l="門派">華山派</td><td data-l="提案內容">名門武學門內傳承的代表</td></tr><tr><td data-l="門派">少林</td><td data-l="提案內容">門規森嚴，低階僧人不得學高階武學。切磋可得防禦系殘卷</td></tr><tr><td data-l="門派">武當</td><td data-l="提案內容">表面超然，可能知道七夜決戰的部分真相</td></tr><tr><td data-l="門派">丐幫</td><td data-l="提案內容">弟子多出身底層，與客棧情報系統相連。幫內以袋數分階級，方燕可與此幫往來</td></tr><tr><td data-l="門派">天隱門</td><td data-l="提案內容">推演失傳與殘缺武學</td></tr><tr><td data-l="門派">回春谷</td><td data-l="提案內容">千機傘、針，木或水，太陰或太極。救人不問出身，少數真正平等的門派。趙晚晴雙親中毒的線索指向谷中叛徒或失竊毒經。治療系殘卷與驗毒權威</td></tr><tr><td data-l="門派">焚天教</td><td data-l="提案內容">刀、掌，火，太陽。信眾多是受壓迫的底層，也是殺師勢力的招募對象之一</td></tr><tr><td data-l="門派">浮煙閣</td><td data-l="提案內容">暗器、短刃，水或金。晏清辭常被誤認為其成員，可作查案誤導</td></tr><tr><td data-l="門派">黑水幫</td><td data-l="提案內容">刀、叉，水或土。控制漕運與私鹽，與鏢局敵對。底層幫眾同樣受幫主壓迫</td></tr></tbody></table>
+<p>下列舊提案名稱不在 19 派名單，使用前先看 <a href="#d-13">D-13</a>：</p>
+<table><thead><tr><th>舊名稱</th><th>提案內容</th><th>相近的既定門派</th></tr></thead><tbody><tr><td data-l="舊名稱">棲鳳閣</td><td data-l="提案內容">雙刺、劍、掌，木，太陰。只收女弟子，以師承與出身論高低。令狐霏的師門可在此派與華山派擇一</td><td data-l="相近的既定門派">無</td></tr><tr><td data-l="舊名稱">迷香谷</td><td data-l="提案內容">雙刺、掌，木或水，太陰。被視為邪派，收容各派逐出的女子，與棲鳳閣互為鏡像</td><td data-l="相近的既定門派">迷蝶谷</td></tr><tr><td data-l="舊名稱">飲血堂</td><td data-l="提案內容">長刀，火或金。以戰養戰，秦烈的刀路與之不同，可供查案對比</td><td data-l="相近的既定門派">長刀門</td></tr></tbody></table>
+<h2 id="sects-4">寫門派的原則 <span class="tag draft">提案</span> </h2>
+<ul><li>每個門派同時是武學來源、查案特徵與立場代表。正派不等於善，邪派不等於惡。</li><li>各派失竊的絕學不同，殘卷散落在遊記所到之處。玩家每到一地，就接觸一個門派。</li><li>殺師勢力不是某個邪派。它從各派受壓迫的人之中招募成員。</li><li>邪派武學經天隱門推演或由黑市殘卷取得。取得方式本身就是立場選擇。</li><li>可參考武俠作品常見的門派原型，但名稱與設定保持原創，不沿用既有作品的獨創門派與招式名。</li></ul><p class="raw"><a href="md/SECTS.md">看這頁的 md 原文</a></p></article>
+<article id="martial-arts" data-title="武學"><h1>武學</h1>
+<p><a href="#home">設定集</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/COMBAT.md" target="_blank" rel="noopener">戰鬥程式</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/DATA_INDEX.md" target="_blank" rel="noopener">武功編號</a></p>
+<h2 id="martial-arts-1">規則 <span class="tag fixed">既定</span> </h2>
+<ul><li>每人配置四個與兵器相關的武學招式。</li><li>內功受體質限制。太陰體質不能修太陽內功，可修太陰與太極。</li><li>武學、內功、絕學都有五行。前後打出相生屬性，會造成額外的相生傷害。攻擊剋制的屬性時傷害提升，攻擊被剋的屬性時傷害降低，另受屬性抗性影響。</li><li>角色的內功決定自身防禦屬性。使用武學可提升熟練度。</li><li>招式差異來自蓄力、單體或群體、控制、破甲、治療、毒素、吸血、回內、扣血高爆擊，以及五行。</li></ul>
+<p>相生：木→火→土→金→水→木。相剋：木剋土、火剋金、土剋水、金剋木、水剋火。</p>
+<h2 id="martial-arts-2">24 套武學 <span class="tag fixed">既定，2026-12-24</span> 與遊戲現況</h2>
+<p>這是設計清單。遊戲目前有 23 套武學、3 招絕學和 6 部心法，兩邊內容不同。<strong>現存武功編號會寫入存檔。</strong>改名、增刪或重排前，先確認對應方式並考慮存檔遷移，見 <a href="#d-14">D-14</a>。</p>
+<p>「同名」表示遊戲已有同名或明顯相同的武學；「無」表示沒有同名武學，後面的名稱只是可參考的相近內容，不是已確認的替換關係。</p>
+<table><thead><tr><th>設計名稱</th><th>設計效果</th><th>遊戲現況</th></tr></thead><tbody><tr><td data-l="設計名稱">落雨劍</td><td data-l="設計效果">單體。每式傷害較低，累積攻擊三次會提高第三段傷害</td><td data-l="遊戲現況">無。相近：連環劍（k22）三連擊</td></tr><tr><td data-l="設計名稱">斷水劍</td><td data-l="設計效果">蓄勢後對中近距離造成群體傷害，內力消耗較大。一式有傷害回內</td><td data-l="遊戲現況">無。相近：長河劍（k18）</td></tr><tr><td data-l="設計名稱">太極拳</td><td data-l="設計效果">防禦、回內。武當武學，外表無痕，內勁震傷</td><td data-l="遊戲現況">無</td></tr><tr><td data-l="設計名稱">醉拳</td><td data-l="設計效果">丐幫武學，效果未寫</td><td data-l="遊戲現況">無</td></tr><tr><td data-l="設計名稱">打狗棒法</td><td data-l="設計效果">丐幫武學，效果未寫</td><td data-l="遊戲現況">無</td></tr><tr><td data-l="設計名稱">破軍槍法</td><td data-l="設計效果">附加破甲，降低敵人防禦</td><td data-l="遊戲現況">同名破軍槍（k20），效果不同：氣血越低傷害越高，末式震懾。破甲在裂石槍（k1）</td></tr><tr><td data-l="設計名稱">春雨傘</td><td data-l="設計效果">一式讓自己普攻回內，一式持續治療血量最低隊友，一式攻擊單體，一式瞬間少量治療</td><td data-l="遊戲現況">無。相近：飛花傘（k2）</td></tr><tr><td data-l="設計名稱">劍落星河</td><td data-l="設計效果">累積絕學較快的單體劍法。絕學倍率最高，且為群體</td><td data-l="遊戲現況">無。相近：絕學劍落長河（k3），目前是單體</td></tr><tr><td data-l="設計名稱">斷嶽刀</td><td data-l="設計效果">一式提升自身爆擊率，其餘三式造成高額單體傷害</td><td data-l="遊戲現況">同名（k12）。目前每式都有額外爆擊率</td></tr><tr><td data-l="設計名稱">流霞扇</td><td data-l="設計效果">單體傷害，並對其他目標造成附加傷害</td><td data-l="遊戲現況">同名（k13），效果相符</td></tr><tr><td data-l="設計名稱">鎮山棍</td><td data-l="設計效果">四式分別為全隊減傷、護盾、嘲諷、群體暈眩</td><td data-l="遊戲現況">同名（k16）。目前四式都架盾，第二、四式震懾，第二式僅在護送時嘲諷</td></tr><tr><td data-l="設計名稱">伏魔棍</td><td data-l="設計效果">一式嘲諷，並有群體控制</td><td data-l="遊戲現況">無</td></tr><tr><td data-l="設計名稱">伏虎拳</td><td data-l="設計效果">近距離單體，傷害較低，每式都有暈眩</td><td data-l="遊戲現況">同名（k17）。目前第二至四式震懾</td></tr><tr><td data-l="設計名稱">排雲掌</td><td data-l="設計效果">遠距離單體掌風，第四式群體</td><td data-l="遊戲現況">同名（k19）。目前是貼身單體，第二至四式震懾</td></tr><tr><td data-l="設計名稱">鳳凰槍</td><td data-l="設計效果">每招都要蓄勢並消耗自身氣血，造成群體傷害。氣血越低傷害越高</td><td data-l="遊戲現況">無。相近：破軍槍（k20）的殘血增傷</td></tr><tr><td data-l="設計名稱">橫江槍</td><td data-l="設計效果">橫掃全場，鄰敵承受 72% 傷害。一式提升自身防禦並嘲諷</td><td data-l="遊戲現況">同名（k23）。橫掃相符，末式另有震懾，沒有防禦與嘲諷式</td></tr><tr><td data-l="設計名稱">燎原槍</td><td data-l="設計效果">效果未寫</td><td data-l="遊戲現況">無</td></tr><tr><td data-l="設計名稱">殘月刀</td><td data-l="設計效果">每式附加 1 層流血，可減療，冷卻較長</td><td data-l="遊戲現況">同名（k24）。目前流血五秒，不疊層也不減療</td></tr><tr><td data-l="設計名稱">清風扇</td><td data-l="設計效果">四式分別為全隊攻擊 +20%、全隊護盾、提升全隊攻速與蓄勢速度、復活隊友</td><td data-l="遊戲現況">同名（k25）。目前四式都是攻擊 +20%</td></tr><tr><td data-l="設計名稱">化雨扇</td><td data-l="設計效果">每式蓄勢 1～3 秒。依序為回復自身內力、治療全隊、後兩式救治氣血最低隊友</td><td data-l="遊戲現況">同名春風化雨扇（k31），效果相符</td></tr><tr><td data-l="設計名稱">焚霜扇</td><td data-l="設計效果">第一、三式減緩敵方攻勢，第二、四式全體燃燒五秒</td><td data-l="遊戲現況">同名（k26），效果相符</td></tr><tr><td data-l="設計名稱">回陽針</td><td data-l="設計效果">純治療，救治氣血比例最低的存活隊友</td><td data-l="遊戲現況">同名（k27），效果相符</td></tr><tr><td data-l="設計名稱">碧蠍針</td><td data-l="設計效果">命中使對手中毒</td><td data-l="遊戲現況">同名（k28），效果相符</td></tr><tr><td data-l="設計名稱">飲血刀法</td><td data-l="設計效果">限太陽心法。首式開啟血怒：十秒內每秒消耗最大氣血 3%，爆擊率增加 45 個百分點，每刀回復實際傷害的 20%。後三式未寫</td><td data-l="遊戲現況">同名（k30）。首式相符，後三式已有單體傷害招式</td></tr></tbody></table>
+<p>遊戲已有、設計清單沒有同名項目的武學：流風劍（k0）、裂石槍（k1）、飛花傘（k2）、星雨訣（k14）、驚雷弩（k15）、長河劍（k18）、飛燕劍（k21）、連環劍（k22）、震脈針（k29）。絕學為劍落長河（k3）、破雲勢（k4）、春雨回天（k5）。設計者尚未表示要刪除它們。</p>
+<p>多數設計武學還沒標五行與所屬門派，查案系統會用到，之後需補齊。</p>
+<h2 id="martial-arts-3">內功體質現況</h2>
+<table><thead><tr><th>角色</th><th>體質</th><th>可修</th></tr></thead><tbody><tr><td data-l="角色">主角</td><td data-l="體質">顯示為太極</td><td data-l="可修">全部，不受限制</td></tr><tr><td data-l="角色">晏清辭</td><td data-l="體質">太陽</td><td data-l="可修">太陽、太極</td></tr><tr><td data-l="角色">趙晚晴</td><td data-l="體質">太陰</td><td data-l="可修">太陰、太極</td></tr></tbody></table>
+<p>主角體質如何決定見 <a href="#d-02">D-02</a>。心法清單見 <a href="#systems-3">現行系統</a>。</p>
+<h2 id="martial-arts-4">配招想法 <span class="tag draft">提案</span> </h2>
+<ul><li>四招的施放順序是放置戰鬥的主要策略。玩家排出相生鏈，自動戰鬥負責執行。</li><li>分段教學：兵器與四個欄位、五行相生、內功體質、門派改良。</li><li>相生鏈要在功能、冷卻、絕學蓄力與敵方屬性之間取捨，否則最佳順序會固定不變。</li></ul>
+<h2 id="martial-arts-5">新武學資料規格 <span class="tag draft">提案</span> </h2>
+<table><thead><tr><th>欄位</th><th>說明</th></tr></thead><tbody><tr><td data-l="欄位">id、名稱、所屬門派</td><td data-l="說明">邪派武學另標取得方式</td></tr><tr><td data-l="欄位">武器、五行</td><td data-l="說明"></td></tr><tr><td data-l="欄位">功能標籤</td><td data-l="說明">主功能只有一個</td></tr><tr><td data-l="欄位">內力、冷卻、蓄勢時間</td><td data-l="說明">絕學預留 is_ultimate</td></tr><tr><td data-l="欄位">體質限制</td><td data-l="說明"></td></tr><tr><td data-l="欄位">熟練度效果</td><td data-l="說明">每級只強化一個面向</td></tr><tr><td data-l="欄位">殘卷來源</td><td data-l="說明"></td></tr><tr><td data-l="欄位">改良套路</td><td data-l="說明">預留，一次只改一個欄位</td></tr><tr><td data-l="欄位">查案特徵</td><td data-l="說明">傷口形狀、方向、發力、殘留痕跡</td></tr></tbody></table>
+<ul><li>相生只增加傷害，不增加控制或治療。</li><li>每個五行都要有輸出招與功能招。相剋增減傷先共用一組參數。</li><li>查案只讀招式的特徵欄位，不為案件另寫一套描述。</li></ul>
+<p>現有 data.json 沒有「所屬門派」與「查案特徵」欄位。新增時需同步 base.json、check.cjs 與設計端。</p>
+<h2 id="martial-arts-6">12 招範例 <span class="tag draft">提案</span> </h2>
+<table><thead><tr><th>招式</th><th>門派</th><th>兵器與五行</th><th>功能</th><th>查案特徵</th></tr></thead><tbody><tr><td data-l="招式">松風劍式</td><td data-l="門派">華山派</td><td data-l="兵器與五行">劍、木</td><td data-l="功能">單體、攻速</td><td data-l="查案特徵">細長劍痕，收招向右上</td></tr><tr><td data-l="招式">斷雲式</td><td data-l="門派">華山派</td><td data-l="兵器與五行">劍、金</td><td data-l="功能">蓄力、破甲</td><td data-l="查案特徵">深而直的劈口，邊緣整齊</td></tr><tr><td data-l="招式">伏魔棍法</td><td data-l="門派">少林</td><td data-l="兵器與五行">長棍、土</td><td data-l="功能">群體、控制</td><td data-l="查案特徵">鈍擊棍痕，無刃口</td></tr><tr><td data-l="招式">金剛反震</td><td data-l="門派">少林</td><td data-l="兵器與五行">拳掌、土</td><td data-l="功能">防禦、反擊</td><td data-l="查案特徵">掌印與內勁震傷並存</td></tr><tr><td data-l="招式">攬雀尾</td><td data-l="門派">武當</td><td data-l="兵器與五行">掌、水</td><td data-l="功能">控制、回內</td><td data-l="查案特徵">外表無痕，內勁震傷</td></tr><tr><td data-l="招式">秋水劍意</td><td data-l="門派">武當</td><td data-l="兵器與五行">劍、水</td><td data-l="功能">單體、卸力</td><td data-l="查案特徵">劍痕淺而連綿，方向多變</td></tr><tr><td data-l="招式">穿雲刺</td><td data-l="門派">棲鳳閣</td><td data-l="兵器與五行">雙刺、木</td><td data-l="功能">單體爆發</td><td data-l="查案特徵">細而深的刺孔，成對出現</td></tr><tr><td data-l="招式">回風拂柳</td><td data-l="門派">棲鳳閣</td><td data-l="兵器與五行">掌、木</td><td data-l="功能">閃避、輔助治療</td><td data-l="查案特徵">幾乎不留傷痕</td></tr><tr><td data-l="招式">打狗棒法</td><td data-l="門派">丐幫</td><td data-l="兵器與五行">短棒、火</td><td data-l="功能">控制、纏鬥</td><td data-l="查案特徵">棒痕雜亂，多在下盤</td></tr><tr><td data-l="招式">醉步連環掌</td><td data-l="門派">丐幫</td><td data-l="兵器與五行">掌、土</td><td data-l="功能">群體、酒後增益</td><td data-l="查案特徵">掌印深淺不一，步跡散亂</td></tr><tr><td data-l="招式">懸壺針</td><td data-l="門派">回春谷</td><td data-l="兵器與五行">針、木</td><td data-l="功能">治癒、解毒</td><td data-l="查案特徵">針孔細小，伴藥香</td></tr><tr><td data-l="招式">千機傘・守</td><td data-l="門派">回春谷</td><td data-l="兵器與五行">千機傘、水</td><td data-l="功能">群體治療、護盾</td><td data-l="查案特徵">傘骨格擋痕，無傷口</td></tr></tbody></table>
+<p>遊戲只有九類兵器：長劍、長槍、千機傘、長刀、摺扇、暗器、弩、長棍、手甲。目前針法歸在暗器，拳掌歸在手甲。雙刺、短棒、短刃、叉與寵物都沒有對應類別。</p><p class="raw"><a href="md/MARTIAL_ARTS.md">看這頁的 md 原文</a></p></article>
+<article id="cases" data-title="查案"><h1>查案</h1>
+<p><a href="#home">設定集</a> · <a href="#story">主線</a> · <a href="#martial-arts">武學</a></p>
+<p><strong>含案件答案。</strong> 實作狀態：尚未製作。</p>
+<h2 id="cases-1">查案模式 <span class="tag fixed">既定</span> </h2>
+<p>類似《逆轉檢事》的現場調查。武學線索有時來自主線或支線任務。</p>
+<ol><li>發生案件，玩家一行前往現場</li><li>從去血腥化的屍體、傷口、血痕與現場痕跡，判斷兇手身高、慣用手和武學招式</li><li>從數個選項中，選出兇手可能使用的武學</li><li>到城鎮尋找兇手</li></ol>
+<h2 id="cases-2">玩法重點 <span class="tag draft">提案，<a href="#d-07">D-07</a></span> </h2>
+<ul><li>查案是遊戲的差異化核心。學過的武學越多，能辨識的線索越多。</li><li>指認分兩步：先判斷武學，再指認人。這呼應「會某派武學，不等於是該派的人」。</li><li>Bad End 可回溯重選並收錄圖鑑。它展示後果，不扣進度。</li><li>同行俠士依專長給提示，羈絆越高提示越具體，但不是破案必要條件。</li></ul>
+<h2 id="cases-3">案件一《酒香裡的刀痕》 <span class="tag draft">提案</span> </h2>
+<p>第一章教學案件，地名與人名暫定。「青石鎮」與「鐵刀門」不在現有 36 區和 19 派名單中，製作前見 <a href="#d-13">D-13</a>。</p>
+<p>教學循環：取得武學線索 → 調查現場 → 拼出兇手特徵 → 選出武學 → 城鎮尋兇 → 指認。</p>
+<p><strong>表現方式</strong>　屍體以衣著、姿態與衣料破口呈現。血痕以牆面暗色痕跡和酒漬混雜呈現。</p>
+<p><strong>前置</strong>　主角下山遭山賊襲擊。山賊使出鐵刀門不外傳的「裂石刀法」。戰後取得圖鑑卡，記載招式「撩石式」：寬刃長刀由左下向右上撩斬，踏實同側腳，扭腰送刀，收招時向持刀側甩刀。</p>
+<h3 id="cases-4">人物</h3>
+<table><thead><tr><th>人物</th><th>身分與特徵</th><th>在案中的角色</th></tr></thead><tbody><tr><td data-l="人物">林小六</td><td data-l="身分與特徵">鏢局趟子手，五尺五</td><td data-l="在案中的角色">死者。受託將裂石刀法殘卷拓本交給周正</td></tr><tr><td data-l="人物">高猛</td><td data-l="身分與特徵">鎮上屠戶、山賊二當家，約六尺，左撇子</td><td data-l="在案中的角色">兇手。學的是殘缺版裂石刀法，想搶拓本補全招式</td></tr><tr><td data-l="人物">周正</td><td data-l="身分與特徵">鐵刀門弟子，五尺六，右撇子</td><td data-l="在案中的角色">頭號嫌疑人。當晚與死者爭吵，被人目擊</td></tr><tr><td data-l="人物">杜三娘</td><td data-l="身分與特徵">酒館掌櫃</td><td data-l="在案中的角色">提供證詞</td></tr><tr><td data-l="人物">陳阿獵</td><td data-l="身分與特徵">獵戶</td><td data-l="在案中的角色">提供證詞</td></tr></tbody></table>
+<p><strong>經過</strong>　亥時，高猛在酒館後巷左手持刀，以撩石式殺人並奪走拓本，圍裙銅扣掉落現場。</p>
+<h3 id="cases-5">現場六個調查點</h3>
+<table><thead><tr><th>調查點</th><th>看到什麼</th><th>推論</th></tr></thead><tbody><tr><td data-l="調查點">屍體衣襟</td><td data-l="看到什麼">一道斜切口由左下至右上，開口寬，無刺孔</td><td data-l="推論">寬刃刀撩斬，不是劍刺或暗器</td></tr><tr><td data-l="調查點">牆面刀痕</td><td data-l="看到什麼">高過死者頭頂約一尺，痕尾上揚</td><td data-l="推論">兇手約六尺，招式是上撩</td></tr><tr><td data-l="調查點">泥地腳印</td><td data-l="看到什麼">左腳印深，步幅大，左靴底有缺口</td><td data-l="推論">左側發力踏實，吻合左手持刀</td></tr><tr><td data-l="調查點">牆面弧形暗痕</td><td data-l="看到什麼">偏左側牆面，有甩濺弧線</td><td data-l="推論">收招向左甩刀，左手持刀</td></tr><tr><td data-l="調查點">被撬開的木匣</td><td data-l="看到什麼">鎖扣被寬刃挑斷，匣內空，旁落一枚銅扣</td><td data-l="推論">目標是匣中物，銅扣來自兇手衣物</td></tr><tr><td data-l="調查點">死者手中紙角</td><td data-l="看到什麼">拓本殘角只剩一個「撩」字</td><td data-l="推論">比對圖鑑，指向撩石式</td></tr></tbody></table>
+<p>同行提示：趙晚晴查看衣襟時說「一刀，沒有補第二下」。秦烈查看腳印時說「撩刀要扭腰，持刀那側的腳踩得特別實」。</p>
+<p><strong>兇手特徵卡</strong>　約六尺、左撇子、寬刃長刀。</p>
+<p><strong>武學四選一</strong></p>
+<ul><li>鐵刀門裂石刀法・撩石式：正確</li><li>華山派劍法・蒼松迎客：錯誤</li><li>飛蝗暗器：錯誤</li><li>千機傘機關：錯誤</li></ul>
+<p>選錯觸發小型 Bad End，可回溯並收錄圖鑑「歧路」。</p>
+<h3 id="cases-6">城鎮尋兇</h3>
+<table><thead><tr><th>地點</th><th>線索</th></tr></thead><tbody><tr><td data-l="地點">鐵匠鋪</td><td data-l="線索">高猛昨夜磨刀，刀柄纏繩的磨損方向顯示左手握持</td></tr><tr><td data-l="地點">酒館</td><td data-l="線索">高猛左手端碗。周正右手持筷，有劍繭，身高不符</td></tr><tr><td data-l="地點">藥鋪</td><td data-l="線索">高猛買金創藥，左手虎口震裂</td></tr><tr><td data-l="地點">肉攤</td><td data-l="線索">左手剁肉，圍裙少一枚銅扣，靴底缺口吻合，靴邊泥土未乾</td></tr></tbody></table>
+<p>集齊任三項證據即可指認。集齊四項，解鎖完整對峙台詞。</p>
+<h3 id="cases-7">指認與結局</h3>
+<ul><li>依序出示銅扣、腳印拓印、傷口方向（武學線索卡）。高猛逃跑，進入可戰術介入的重要戰鬥。他使用殘缺版撩石式，玩家可用剛學會的前搖辨識來閃避或反擊。</li><li>搜出拓本與半枚黑鐵令牌。紋路與師父遇害現場的令牌相似但不相同，暗示有人在收購各派殘卷。</li><li>周正洗清嫌疑，解鎖切磋教學。慕容清秋抵達青石鎮，誤認主角的劍法，接回主線。</li><li>獎勵：裂石刀法殘卷線索、稱號、銅扣收藏品。</li></ul>
+<h3 id="cases-8">Bad End</h3>
+<table><thead><tr><th>錯誤選擇</th><th>後果</th></tr></thead><tbody><tr><td data-l="錯誤選擇">選華山派劍法</td><td data-l="後果">兩派衝突，真兇逃走</td></tr><tr><td data-l="錯誤選擇">指認周正</td><td data-l="後果">鐵刀門圍攻，青石鎮封鎮</td></tr><tr><td data-l="錯誤選擇">指認杜三娘</td><td data-l="後果">酒館歇業，情報線全斷</td></tr></tbody></table>
+<p>全部可回溯並收錄圖鑑，不扣進度。</p>
+<h3 id="cases-9">後續案件</h3>
+<p>依提示與錯誤次數評級，影響稱號與額外獎勵。後續案件逐步加入內功屬性（傷口寒熱）、體質、輕功步法與毒素種類。</p><p class="raw"><a href="md/CASES.md">看這頁的 md 原文</a></p></article>
+<article id="gameplay" data-title="玩法"><h1>玩法</h1>
+<p><a href="#home">設定集</a> · <a href="#systems">現行系統</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/GAME_DESIGN.md" target="_blank" rel="noopener">遊戲設計</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ECONOMY.md" target="_blank" rel="noopener">經濟</a></p>
+<p>除非另有標記，本頁為既定設定。括號說明實作狀態。</p>
+<h2 id="gameplay-1">日常循環</h2>
+<ul><li>每日秘境提供提升資源（已有三類秘境）。</li><li>每週幫會活動提供貢獻值，獲得官銀，並以貢獻值兌換珍貴資源（未製作）。</li><li>拾取地圖物件，湊齊線索可得該等級的紫品裝備（已有）。</li><li>隨主線或支線解鎖同行俠友，羈絆值解鎖專屬劇情（目前隊員固定，羈絆只增加戰鬥經驗）。</li><li>掛機符合條件時可發現奇遇，例如帶著特定俠友。奇遇本身由玩家手動完成（目前依命盤與地點觸發，不看同行俠友）。</li><li>完成特定成就可得稱號，永久提升少許素質。加成很少，但會讓人想達成（未製作）。</li></ul>
+<h2 id="gameplay-2">委託（懸賞榜）</h2>
+<p>提升經驗與內功領悟值。類型包括擊殺指定數量的怪物、採集草藥、繳交獸材與護送。</p>
+<p>護送目標占一個同行位置，只能上陣主角與一名俠友。目標沒有技能，倒下或超過時限即失敗（已有，目前固定由護送目標取代趙晚晴）。</p>
+<h2 id="gameplay-3">裝備與銘刻</h2>
+<ul><li>四品由高到低：一品金色、二品紫色、三品藍色、四品白色。裝備品階決定詞綴最多數量，和詞綴自身的品階是兩回事。</li><li>白、藍、紫、金裝的詞綴隨機。橙、紅在金之上，詞綴固定，紅色可提升適用等級。橙紅與金的強弱說法待確認，見 <a href="#d-05">D-05</a>。</li><li>每 9～11 級必有一座城市，每座城市有一間鐵匠鋪。製造紫色機率 10%、金色 1%（目前紫色 5%，見 <a href="#g-03">G-03</a>）。</li><li>紫色、金色裝備有套裝特效（目前紫、橙有特效，金沒有，見 <a href="#g-04">G-04</a>）。</li><li>有淬鍊輔助道具。範圍傷害詞綴只提高濺射與範圍技能傷害，不會把單體技能變成範圍技能（已有）。</li></ul>
+<table><thead><tr><th>屬性</th><th>詞綴</th></tr></thead><tbody><tr><td data-l="屬性">無</td><td data-l="詞綴">全卦象、全武學傷害、對獸傷害、對人傷害、全屬性抗性</td></tr><tr><td data-l="屬性">火（離）</td><td data-l="詞綴">攻擊力、爆擊傷害、範圍傷害、擊殺回血、命中回血、火抗性</td></tr><tr><td data-l="屬性">水（坎）</td><td data-l="詞綴">內力自然回復、傷害回內、命中回內、水抗性</td></tr><tr><td data-l="屬性">木（震、巽）</td><td data-l="詞綴">冷卻、攻擊速度、蓄勢速度、閃避率、木抗性</td></tr><tr><td data-l="屬性">金（乾、兌）</td><td data-l="詞綴">爆擊率、指定兵器傷害、內力消耗減免、金抗性</td></tr><tr><td data-l="屬性">土（坤、艮）</td><td data-l="詞綴">減傷、防禦力、爆擊抗性、氣血、氣血自然回復、土抗性</td></tr></tbody></table>
+<h2 id="gameplay-4">幫會（未製作）</h2>
+<ul><li>幫會建設與陣法圖譜需要特殊素材和不同陣法配置。共同完成一套陣法研究後，參與者取得圖譜。離開幫會也不會失去已學會的陣法。</li><li>兵推試武排行榜記錄最短通關時間、最佳護送、最少氣血損失、指定兵器、不同內功體質、特殊限制與多流派挑戰，並依排名發放稱號。</li></ul>
+<table><thead><tr><th>兵推試武</th><th>目標</th><th>擅長流派</th></tr></thead><tbody><tr><td data-l="兵推試武">孤城護民</td><td data-l="目標">保護百姓</td><td data-l="擅長流派">防禦、治療、控制</td></tr><tr><td data-l="兵推試武">百獸來襲</td><td data-l="目標">擊退大量敵人</td><td data-l="擅長流派">範圍、攻速</td></tr><tr><td data-l="兵推試武">一劍問心</td><td data-l="目標">對抗單一高手</td><td data-l="擅長流派">爆發、反擊</td></tr><tr><td data-l="兵推試武">絕境求生</td><td data-l="目標">長時間戰鬥存活</td><td data-l="擅長流派">回內、回血、防禦</td></tr><tr><td data-l="兵推試武">三方混戰</td><td data-l="目標">處理不同定位的敵人</td><td data-l="擅長流派">控制、破甲、連攜</td></tr><tr><td data-l="兵推試武">破陣之試</td><td data-l="目標">擊破敵方陣法</td><td data-l="擅長流派">站位、集火、戰術</td></tr><tr><td data-l="兵推試武">千招不絕</td><td data-l="目標">維持武學循環</td><td data-l="擅長流派">回內、冷卻</td></tr><tr><td data-l="兵推試武">以寡敵眾</td><td data-l="目標">限制隊伍人數</td><td data-l="擅長流派">多功能武學</td></tr></tbody></table>
+<h2 id="gameplay-5">社交</h2>
+<ul><li>全服廣播、全服聊天（有等級與時間間隔限制）、幫會聊天與對話框（聊天已有，幫會未開放）。</li><li>玩家主頁可用主角、高羈絆俠士或已討伐異獸的立繪作頭像，並安排一名助戰俠士供他人借用（已有。異獸尚未開放）。</li><li><strong>人緣</strong>：助戰被借用時提高，用於排行榜。每日對同一好友只能 +1（已有人緣與排行，但沒有每日對象限制，見 <a href="#g-09">G-09</a>）。</li><li><strong>情義值</strong>：玩家之間的友好度。助戰、私聊與協助完成幫會任務時增加（目前只有好友助戰會增加）。</li><li><strong>情報力</strong>：客棧情報系統。情報被點讚後增加，每日對同一玩家只能 +1（未製作）。</li></ul>
+<h2 id="gameplay-6">收費（未接金流）</h2>
+<table><thead><tr><th>項目</th><th>價格</th><th>內容</th><th>狀態</th></tr></thead><tbody><tr><td data-l="項目">看廣告</td><td data-l="價格">免費</td><td data-l="內容">獲得秘境次數</td><td data-l="狀態">未製作</td></tr><tr><td data-l="項目">免廣告會員</td><td data-l="價格">50 元／30 天</td><td data-l="內容">免看廣告</td><td data-l="狀態">未製作</td></tr><tr><td data-l="項目">名俠帖</td><td data-l="價格">130 元／月</td><td data-l="內容">自訂世界頻道名稱顏色，每日多 1 次探秘令。不含免廣告</td><td data-l="狀態">有使用流程</td></tr><tr><td data-l="項目">探秘令</td><td data-l="價格">未定</td><td data-l="內容">當日秘境次數 +1</td><td data-l="狀態">有使用流程</td></tr><tr><td data-l="項目">令書</td><td data-l="價格">未定</td><td data-l="內容">發布全服跑馬燈 3 秒，可在客棧查今日紀錄</td><td data-l="狀態">有使用流程</td></tr><tr><td data-l="項目">宣名帖</td><td data-l="價格">200 元，一次性</td><td data-l="內容">改名</td><td data-l="狀態">有使用流程</td></tr></tbody></table>
+<p>單價見 <a href="#d-09">D-09</a>。上線收費前的條件見 <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ROADMAP.md" target="_blank" rel="noopener">開發路線</a>。</p>
+<h2 id="gameplay-7">玩法建議 <span class="tag draft">提案</span> </h2>
+<ul><li>奇遇連接放置與主動探索。要提示玩家帶誰、去哪裡掛機，避免無提示的隨機等待，見 <a href="#d-08">D-08</a>。</li><li>每日秘境、每週幫會和委託應與主線查案、遊記探索共用資源，避免各玩各的。</li><li>稱號加成需設上限或遞減，避免成為必刷的戰力門檻。</li></ul><p class="raw"><a href="md/GAMEPLAY.md">看這頁的 md 原文</a></p></article>
+<article id="systems" data-title="現行系統"><h1>現行系統</h1>
+<p><a href="#home">設定集</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/COMBAT.md" target="_blank" rel="noopener">戰鬥程式</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ECONOMY.md" target="_blank" rel="noopener">經濟</a></p>
+<p>本頁全部是<span class="tag now">現況</span>，已對照提交 <code>b5eefef</code>。數值與公式尚未定案，需要時直接查程式，不要從本頁推算。</p>
+<h2 id="systems-1">命盤與八卦</h2>
+<ul><li>主角升級得到配點，自行分配到八卦。配點先暫存，可加減或重設，確認後才套用。戰鬥或狩獵中不能確認。</li><li>洗髓丹可退回全部配點。若氣血上限因此下降，目前氣血同步降到新上限。</li><li>同一卦投入越多，每點收益越少，並趨近上限。鼓勵分散配點，形成流派取捨。</li><li>裝備的指定卦象與全卦象銘刻會併入命盤一起遞減。直接加屬性的銘刻和心法效果另外計算。</li><li>奇遇只看主角親手配的點數，不看裝備加成。</li></ul>
+<table><thead><tr><th>卦</th><th>作用</th></tr></thead><tbody><tr><td data-l="卦">乾</td><td data-l="作用">攻擊、爆擊傷害</td></tr><tr><td data-l="卦">兌</td><td data-l="作用">降低內力消耗，提高奇遇機緣</td></tr><tr><td data-l="卦">離</td><td data-l="作用">縮短冷卻，提高武學傷害</td></tr><tr><td data-l="卦">震</td><td data-l="作用">命中、攻速、蓄勢速度</td></tr><tr><td data-l="卦">巽</td><td data-l="作用">閃避，開啟奇遇的探查類選項</td></tr><tr><td data-l="卦">坎</td><td data-l="作用">內力回復</td></tr><tr><td data-l="卦">艮</td><td data-l="作用">爆擊率、抗爆擊率</td></tr><tr><td data-l="卦">坤</td><td data-l="作用">固定防禦、氣血上限</td></tr></tbody></table>
+<p>同行俠士自動配點，不能手動調整。晏清辭依乾、離、艮、乾、坤、離循環，偏輸出。趙晚晴依坎、兌、巽、坎、震、兌循環，偏輔助。</p>
+<p>程式位置：40-character.js 的 gua18、traits21、destiny。</p>
+<h2 id="systems-2">五行</h2>
+<ul><li>前一名角色出招後，由<strong>另一名</strong>角色打出下一個相生屬性，才會觸發相生。同一人連放不算。</li><li>攻擊剋制敵人屬性時增傷。敵人攻擊剋制角色心法屬性時，角色受到的傷害增加。</li><li>相生與相剋可疊加。無屬性不參與兩者。</li><li>全屬性與單一屬性抗性會合併計算，但不會完全免疫。</li><li>相生也會提高治療量。護盾不受影響。</li></ul>
+<p>程式位置：60-combat.js 的 magic、enemyTurn，42-martial.js 的 cycle。</p>
+<h2 id="systems-3">心法</h2>
+<table><thead><tr><th>心法</th><th>五行</th><th>陰陽</th><th>特性</th></tr></thead><tbody><tr><td data-l="心法">凝氣訣</td><td data-l="五行">無</td><td data-l="陰陽">太極</td><td data-l="特性">降低內力消耗</td></tr><tr><td data-l="心法">松風心經</td><td data-l="五行">木</td><td data-l="陰陽">陽</td><td data-l="特性">爆擊時吸血</td></tr><tr><td data-l="心法">聽雨訣</td><td data-l="五行">水</td><td data-l="陰陽">陰</td><td data-l="特性">大幅降低內力消耗</td></tr><tr><td data-l="心法">寒江心經</td><td data-l="五行">金</td><td data-l="陰陽">陰</td><td data-l="特性">提高爆擊率</td></tr><tr><td data-l="心法">歸元功</td><td data-l="五行">火</td><td data-l="陰陽">陽</td><td data-l="特性">減傷</td></tr><tr><td data-l="心法">照月訣</td><td data-l="五行">木</td><td data-l="陰陽">太極</td><td data-l="特性">爆擊與減傷</td></tr></tbody></table>
+<ul><li>每門心法都能回氣。升級會強化特性與回氣。</li><li>飲血刀法需裝配陽屬心法，長河劍需裝配陰屬心法。</li><li>悟丹給俠士對應屬性的專屬領悟。心法升級先扣專屬領悟，不足再扣一般領悟。</li></ul>
+<h2 id="systems-4">輔石</h2>
+<p>淬鍊時可放一顆，提高抽中偏好銘刻的機率，但不保證。偏好池沒有合格銘刻時改用普通抽取。傷害吸血不在任何偏好池。</p>
+<table><thead><tr><th>輔石</th><th>指定卦</th><th>偏好銘刻</th></tr></thead><tbody><tr><td data-l="輔石">無相石</td><td data-l="指定卦">無</td><td data-l="偏好銘刻">全卦象、全武學傷害、對獸傷害、對人傷害、全屬性抗性</td></tr><tr><td data-l="輔石">赤焰石</td><td data-l="指定卦">離</td><td data-l="偏好銘刻">攻擊力、爆擊傷害、範圍傷害、擊殺回血、命中回血、火抗性</td></tr><tr><td data-l="輔石">寒潭石</td><td data-l="指定卦">坎</td><td data-l="偏好銘刻">每秒內力回復、傷害回內、命中回內、水抗性</td></tr><tr><td data-l="輔石">青木石</td><td data-l="指定卦">震、巽</td><td data-l="偏好銘刻">冷卻減少、普攻間隔縮短、蓄勢速度、閃避率、木抗性</td></tr><tr><td data-l="輔石">金曜石</td><td data-l="指定卦">乾、兌</td><td data-l="偏好銘刻">爆擊率、指定兵器傷害、內力消耗減免、金抗性</td></tr><tr><td data-l="輔石">厚土石</td><td data-l="指定卦">坤、艮</td><td data-l="偏好銘刻">減傷率、防禦力、爆擊抗性、氣血、自然回復率、土抗性</td></tr></tbody></table>
+<h2 id="systems-5">銘刻</h2>
+<ul><li>裝備品質由低到高：白、藍、紫、金、橙、紅。品質越高，銘刻條數上限越多，也越容易抽到高品級。</li><li>每條銘刻另有品級，一品最高。同一件裝備不會重複同一種銘刻。數值上限隨裝備等級成長。</li><li>橙、紅裝備的銘刻固定，不能洗或刪。</li><li>指定兵器傷害只有使用對應兵器時才生效。</li><li>命中類回復會計入濺射傷害。小數會在該場戰鬥中累積。</li></ul>
+<table><thead><tr><th>操作</th><th>道具</th><th>規則</th></tr></thead><tbody><tr><td data-l="操作">洗紋</td><td data-l="道具">洗紋砂</td><td data-l="規則">重抽未鎖定的銘刻。每鎖一條，多用一份鎮紋砂。不能全部鎖定</td></tr><tr><td data-l="操作">消紋</td><td data-l="道具">消紋符</td><td data-l="規則">移除一條未鎖定的銘刻，至少保留一條</td></tr><tr><td data-l="操作">昇華</td><td data-l="道具">昇華玉</td><td data-l="規則">將一條提升一個品級，一品為止</td></tr><tr><td data-l="操作">添紋</td><td data-l="道具">添紋符</td><td data-l="規則">為行囊中條數未滿的裝備加一條</td></tr></tbody></table>
+<p>洗紋或消紋會失去一、二品銘刻時，先請玩家確認。取消不扣道具。</p>
+<p>程式位置：44-items.js 的 roll31、bonuses31，48-forge.js 的 draw32、refine32。</p>
+<h2 id="systems-6">兵器強化</h2>
+<p>五個部位名稱隨兵器不同，效果依序相同。</p>
+<table><thead><tr><th>兵器</th><th>攻擊力</th><th>攻擊距離</th><th>攻擊角度</th><th>攻擊速度</th><th>技能冷卻</th></tr></thead><tbody><tr><td data-l="兵器">長劍</td><td data-l="攻擊力">劍心</td><td data-l="攻擊距離">握柄</td><td data-l="攻擊角度">護手</td><td data-l="攻擊速度">劍穗</td><td data-l="技能冷卻">劍匣</td></tr><tr><td data-l="兵器">長槍</td><td data-l="攻擊力">槍芯</td><td data-l="攻擊距離">握柄</td><td data-l="攻擊角度">槍纓</td><td data-l="攻擊速度">槍頭</td><td data-l="技能冷卻">槍套</td></tr><tr><td data-l="兵器">千機傘</td><td data-l="攻擊力">傘骨</td><td data-l="攻擊距離">傘柄</td><td data-l="攻擊角度">傘面</td><td data-l="攻擊速度">傘軸</td><td data-l="技能冷卻">傘扣</td></tr><tr><td data-l="兵器">長刀</td><td data-l="攻擊力">刀心</td><td data-l="攻擊距離">握柄</td><td data-l="攻擊角度">護手</td><td data-l="攻擊速度">刀鐔</td><td data-l="技能冷卻">刀鞘</td></tr><tr><td data-l="兵器">摺扇</td><td data-l="攻擊力">扇骨</td><td data-l="攻擊距離">扇柄</td><td data-l="攻擊角度">扇面</td><td data-l="攻擊速度">扇釘</td><td data-l="技能冷卻">扇墜</td></tr><tr><td data-l="兵器">暗器</td><td data-l="攻擊力">鏢心</td><td data-l="攻擊距離">指環</td><td data-l="攻擊角度">翼紋</td><td data-l="攻擊速度">流蘇</td><td data-l="技能冷卻">鏢囊</td></tr><tr><td data-l="兵器">弩</td><td data-l="攻擊力">弩心</td><td data-l="攻擊距離">握柄</td><td data-l="攻擊角度">弩翼</td><td data-l="攻擊速度">弦印</td><td data-l="技能冷卻">弩匣</td></tr><tr><td data-l="兵器">長棍</td><td data-l="攻擊力">棍芯</td><td data-l="攻擊距離">握帶</td><td data-l="攻擊角度">棍箍</td><td data-l="攻擊速度">棍梢</td><td data-l="技能冷卻">棍尾</td></tr><tr><td data-l="兵器">手甲</td><td data-l="攻擊力">甲片</td><td data-l="攻擊距離">腕帶</td><td data-l="攻擊角度">護指</td><td data-l="攻擊速度">掌紋</td><td data-l="技能冷卻">玉扣</td></tr></tbody></table>
+<ul><li>攻擊力只放大兵器自身的基礎攻擊。</li><li><strong>攻擊距離不增加射程</strong>。角色站在後排，或場上有多名敵人時，它會提高傷害。</li><li><strong>攻擊角度不增加目標數</strong>，只提高既有範圍傷害。</li><li>等級越高，成功率越低。失敗保留等級，但仍消耗玄鐵與銅錢。俠義為負時，銅錢費用增加。</li><li>橙、紅裝備可用天晶提升裝備等級。紅色兵器升階後，各部位強化等級減半，可能出現小數。</li></ul>
+<h2 id="systems-7">奇遇與支線</h2>
+<ol><li>抵達小圖或戰鬥後，在合格時機判定。城內、戰鬥中、已有進行中的支線或懸賞時不觸發。</li><li>先判定支線。俠義的絕對值越高越容易觸發，觸發後不再判定奇遇。目前支線只在每區第一個小圖觸發，每區一次。</li><li>再判定奇遇。主角親手配的兌越高，機率越高。</li><li>從目前區域與地點挑選尚未遇過的事件。沒有候選時，出現可重複的「路旁清泉」。</li><li>正式奇遇一出現就記為已遇。即使只能選一般選項，也不會再出現。</li><li>特殊選項需要主角配過對應卦，回復較多並給銅錢。通關模式符合條件時，隨機選一般或特殊；不符合則選一般。</li></ol>
+<table><thead><tr><th>奇遇</th><th>地點（皆在臨川）</th><th>一般選項</th><th>特殊選項</th></tr></thead><tbody><tr><td data-l="奇遇">竹下茶攤</td><td data-l="地點（皆在臨川）">任一合格小圖</td><td data-l="一般選項">接信喝茶</td><td data-l="特殊選項">兌：商議酬勞</td></tr><tr><td data-l="奇遇">林間足跡</td><td data-l="地點（皆在臨川）">任一合格小圖</td><td data-l="一般選項">就地調息</td><td data-l="特殊選項">巽：循跡探查</td></tr><tr><td data-l="奇遇">斷橋聽曲</td><td data-l="地點（皆在臨川）">斷橋</td><td data-l="一般選項">靜聽</td><td data-l="特殊選項">兌：唱和</td></tr><tr><td data-l="奇遇">谷中藥香</td><td data-l="地點（皆在臨川）">巖流谷</td><td data-l="一般選項">指路相助</td><td data-l="特殊選項">巽：攀崖採藥</td></tr><tr><td data-l="奇遇">雨亭殘局</td><td data-l="地點（皆在臨川）">聽雨亭</td><td data-l="一般選項">陪坐聽雨</td><td data-l="特殊選項">兌：對弈</td></tr><tr><td data-l="奇遇">石壁題詩</td><td data-l="地點（皆在臨川）">藏書洞</td><td data-l="一般選項">默讀詩句</td><td data-l="特殊選項">巽：辨認落款</td></tr></tbody></table>
+<p>程式位置：32-story.js 的 encounter、moral23、resolveChance。</p>
+<h2 id="systems-8">其他條件事件</h2>
+<ul><li><strong>客棧打聽</strong>：向人物打聽近況，每區每人只結算一次。其中一人的近況會通往支線。</li><li><strong>二樓休息</strong>：完成後可能觸發好友事件，隨機一名同行俠士增加羈絆。</li><li><strong>主城捕快</strong>：俠義為負時可能被攔下，可選擇繳罰款或拒捕。俠義越低越容易觸發，檢查有冷卻。</li><li><strong>隱藏寶箱</strong>：在特定節點發現，可得該區紫品兵器。</li><li><strong>紙條線索</strong>：同一小圖不重複。集滿後到指定節點拾取紫品兵器，與寶箱分開記錄。</li><li><strong>藥材採集</strong>：採集點有冷卻。</li><li><strong>異獸</strong>：已有資料與弱點，尚未開放。</li></ul>
+<h2 id="systems-9">系統連動</h2>
+<ul><li>命盤與銘刻：裝備能補卦。戰鬥看穿戴後的結果，奇遇只看手配點數。</li><li>心法與武學：心法同時決定防禦屬性、陰陽與部分武學門檻。</li><li>兵器部位與銘刻：範圍、攻速與冷卻是同方向的兩層投資。</li><li>八卦與奇遇：兌影響觸發機率，兌與巽開啟特殊選項。</li><li>俠義影響支線、捕快、強化費用與部分懸賞。</li></ul>
+<h2 id="systems-10">接手時留意</h2>
+<ul><li>巽卦介面寫有「追蹤能力」，實際只有閃避與奇遇選項。</li><li>奇遇以名稱記錄是否遇過。改名會讓它重新出現，不同區域的同名事件會互相排斥。</li><li>程式內五行順序是木、火、土、金、水。輔石順序是無、火、水、木、金、土，兩者不能共用索引。</li></ul><p class="raw"><a href="md/SYSTEMS.md">看這頁的 md 原文</a></p></article>
+<article id="direction" data-title="開發方向"><h1>開發方向</h1>
+<p><a href="#home">設定集</a> · <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ROADMAP.md" target="_blank" rel="noopener">功能狀態</a> · <a href="#decisions">待決事項</a></p>
+<p>本頁說明內容與玩法方向。社交、付費與上線條件看根目錄的 <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ROADMAP.md" target="_blank" rel="noopener">開發路線</a>。</p>
+<h2 id="direction-1">劇情深度（設計者取捨，2026-12-25）</h2>
+<p>深度來自<strong>局部差異與即時回饋</strong>，不靠全域時間推進，也不靠很久以後才爆發的連鎖分支。</p>
+<table><thead><tr><th>判斷</th><th>做法</th></tr></thead><tbody><tr><td data-l="判斷">可以有</td><td data-l="做法">同行俠友之間的羈絆差距，反映在對話與互動</td></tr><tr><td data-l="判斷">可以有</td><td data-l="做法">武學知識：學過、辨識過越多武學，查案與對話的選項越多</td></tr><tr><td data-l="判斷">可以有</td><td data-l="做法">俠友對同一事件立場不同，玩家的選擇對各人羈絆影響不同</td></tr><tr><td data-l="判斷">可參考，細節未定</td><td data-l="做法">聲望與八卦只影響局部台詞和 NPC 態度，不牽動主線大分支</td></tr><tr><td data-l="判斷">可參考，細節未定</td><td data-l="做法">切磋的邀請與開放條件，可和聲望或武學知識掛鉤</td></tr><tr><td data-l="判斷">可參考，細節未定</td><td data-l="做法">同一套武學有多種取得方式，例如切磋、交易、黑市，反映玩家立場</td></tr><tr><td data-l="判斷">可能不適用</td><td data-l="做法">江湖曆：世界時間自行推進、事件限時發生。玩家進度不同步，難以成立</td></tr><tr><td data-l="判斷">不做</td><td data-l="做法">延遲選項：選擇隔很久才引發連鎖後果，過於複雜</td></tr></tbody></table>
+<p>設計者尚未表態：查案指認後果分級、Bad End 改為傷痕劇情、由累積旗標決定結局。這三項仍是提案。</p>
+<h2 id="direction-2">目前進度</h2>
+<ul><li>已有：戰鬥、裝備、狩獵、秘境、委託、帳號與雲端存檔、聊天、好友、排行和主頁。詳細狀態見 <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ROADMAP.md" target="_blank" rel="noopener">開發路線</a>。</li><li>已有方向、細節未定：<a href="#martial-arts">24 套武學</a>。</li><li>尚未安排：主線劇情、人物劇情、切磋、門派、幫會系統。</li></ul>
+<h2 id="direction-3">優先順序 <span class="tag draft">提案</span> </h2>
+<p>先完成一段可玩的核心循環，再擴充門派、幫會與付費。裝備、頻道和主頁已足夠，暫停擴充。</p>
+<table><thead><tr><th>順序</th><th>內容</th><th>完成條件</th></tr></thead><tbody><tr><td data-l="順序">P0 武學細節</td><td data-l="內容">武學同時影響戰鬥、查案、切磋、門派改良與詞綴，是最大阻塞。先定資料規格，再用 12～20 招驗證</td><td data-l="完成條件">規格確認，<a href="#martial-arts-6">範例招式</a> 可用</td></tr><tr><td data-l="順序">P0 核心循環</td><td data-l="內容">命名 → 序章師父之死與令牌 → 三人自動戰鬥與五行 → 探索觸發案件一 → 獎勵 → 離線收益與存檔 → 第一階羈絆劇情（先做秦烈、趙晚晴）</td><td data-l="完成條件">新玩家 10 分鐘內懂排招、打贏第一場並完成第一案。隔天回來有明確目標</td></tr><tr><td data-l="順序">P1 內容流程</td><td data-l="內容">先定劇情腳本與案件資料格式，再量產第一章。加入簡化切磋、三種委託與每日秘境</td><td data-l="完成條件">新案件不需改程式即可加入</td></tr><tr><td data-l="順序">P2 門派與幫會</td><td data-l="內容">武學規格穩定後再做改良套路，並提供單人途徑。兵推試武可先做成單人挑戰</td><td data-l="完成條件"></td></tr><tr><td data-l="順序">P3 營運與收費</td><td data-l="內容">排行、幫會、聊天廣播穩定後，再處理付費與廣告，包括金流驗證、隱私政策與服務條款</td><td data-l="完成條件"></td></tr></tbody></table>
+<p>暫時不做：再擴充裝備詞綴、頻道或主頁裝飾，先租伺服器或接付費，一次寫完所有角色劇情。</p>
+<p>核心循環中，戰鬥、離線收益、存檔與命名已有基礎。真正缺少的是序章、案件系統與羈絆劇情。</p>
+<h2 id="direction-4">伺服器方向</h2>
+<p>原提案建議重寫為 Fastify 加 PostgreSQL，前提是遊戲仍只在聊天工具內。現在專案已有 Node.js 伺服器、SQLite、帳號、雲端存檔與即時連線，<strong>不要依舊提案重寫</strong>。是否更換技術見 <a href="#d-15">D-15</a>。</p>
+<p>仍可採用的原則：貨幣、道具、抽取、離線收益與付費權益由伺服器計算和驗證，前端數值不可信任。密碼須雜湊，並具備權限檢查與頻率限制。目前戰鬥與資產仍由前端計算，見 <a href="https://github.com/EastJin7/Wuxia-X-Way/blob/main/ROADMAP.md" target="_blank" rel="noopener">開發路線</a>。</p><p class="raw"><a href="md/DIRECTION.md">看這頁的 md 原文</a></p></article>
+<article id="decisions" data-title="待決事項"><h1>待決事項</h1>
+<p><a href="#home">設定集</a></p>
+<p>設計者決定後，在「決定」欄填入結果與日期，並更新對應文件。欄位空白就是尚未定案，agent 不得自行選一個當成答案。</p>
+<h2 id="decisions-1">會影響下一步，建議先定</h2>
+<table><thead><tr><th>編號</th><th>問題</th><th>參考</th><th>決定</th></tr></thead><tbody><tr id="d-01"><td data-l="編號">D-01</td><td data-l="問題">方燕的武器與性格</td><td data-l="參考">提案：客棧市井情報人，長鞭或雙環。遊戲目前沒有這兩類兵器</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-02"><td data-l="編號">D-02</td><td data-l="問題">主角體質如何決定？由玩家開局選擇、固定，還是劇情揭露？同行俠士是否固定</td><td data-l="參考">現況：主角不受限制，晏清辭太陽，趙晚晴太陰。可呼應天隱門門主無法凝聚內力</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-03"><td data-l="編號">D-03</td><td data-l="問題">絕學是否占四個武學欄位之一</td><td data-l="參考">現況：獨立欄位，四招之外另裝一招絕學</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-04"><td data-l="編號">D-04</td><td data-l="問題">門派改良是否有單人取得途徑</td><td data-l="參考">改良會消耗幫會資源。較慢的單人途徑可落實「個人進度不依賴社交」</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-05"><td data-l="編號">D-05</td><td data-l="問題">橙、紅裝備效果的說法</td><td data-l="參考">原文「實際效果不一定比金差」，疑似應為「不一定比金好」，也就是洗得好的金裝可能反超</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-13"><td data-l="編號">D-13</td><td data-l="問題">不在 19 派名單的名稱如何處理</td><td data-l="參考">棲鳳閣、迷香谷、飲血堂、鐵刀門。後三者與迷蝶谷、長刀門相近，是否改名或合併？案件一的青石鎮要放在哪一區</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-14"><td data-l="編號">D-14</td><td data-l="問題">24 套設計武學如何對應現有 23 套</td><td data-l="參考">逐套決定改效果、改名、新增或保留。編號會寫入存檔。對照見 <a href="#martial-arts">武學</a></td><td data-l="決定"><span class="open">尚未決定</span></td></tr></tbody></table>
+<h2 id="decisions-2">提案待確認</h2>
+<table><thead><tr><th>編號</th><th>問題</th><th>參考</th><th>決定</th></tr></thead><tbody><tr id="d-06"><td data-l="編號">D-06</td><td data-l="問題">角色出場順序與五階羈絆</td><td data-l="參考"><a href="#characters">角色</a>。提案由秦烈、趙晚晴先同行，現況則由晏清辭、趙晚晴開局同行</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-07"><td data-l="編號">D-07</td><td data-l="問題">查案指認分兩步與 Bad End 回溯</td><td data-l="參考"><a href="#cases">查案</a></td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-08"><td data-l="編號">D-08</td><td data-l="問題">奇遇觸發的提示與保底</td><td data-l="參考">要讓玩家知道帶誰、在哪裡掛機</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-09"><td data-l="編號">D-09</td><td data-l="問題">探秘令、令書的單價與貨幣單位</td><td data-l="參考"><a href="#gameplay">收費</a></td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-15"><td data-l="編號">D-15</td><td data-l="問題">是否更換伺服器技術</td><td data-l="參考">現況是 Node.js 加 SQLite，舊提案是 Fastify 加 PostgreSQL。決定前沿用現況</td><td data-l="決定"><span class="open">尚未決定</span></td></tr></tbody></table>
+<h2 id="decisions-3">劇情懸念，可刻意留白</h2>
+<table><thead><tr><th>編號</th><th>問題</th><th>參考</th><th>決定</th></tr></thead><tbody><tr id="d-10"><td data-l="編號">D-10</td><td data-l="問題">主角的身世</td><td data-l="參考">師父原本要告訴他的是什麼</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-11"><td data-l="編號">D-11</td><td data-l="問題">令牌屬於哪一方</td><td data-l="參考">晏清辭又為何能在客棧詢問後找上主角</td><td data-l="決定"><span class="open">尚未決定</span></td></tr><tr id="d-12"><td data-l="編號">D-12</td><td data-l="問題">令狐霏與慕容清秋都用劍，如何區分</td><td data-l="參考">提案：一人已疏離體制，一人仍相信體制</td><td data-l="決定"><span class="open">尚未決定</span></td></tr></tbody></table>
+<p><a href="#d-01">D-01</a> 至 <a href="#d-12">D-12</a> 來自設計者整理頁的 12 項。<a href="#d-13">D-13</a> 至 <a href="#d-15">D-15</a> 是比對專案後新增。</p>
+<h2 id="decisions-4">設定與程式的落差</h2>
+<p>以下是既定設定與目前遊戲不同之處。未確認前，兩邊都保持原樣。</p>
+<table><thead><tr><th>編號</th><th>既定設定</th><th>現況</th><th>處理</th></tr></thead><tbody><tr id="g-01"><td data-l="編號">G-01</td><td data-l="既定設定">晏清辭預設武器是暗器</td><td data-l="現況">開局拿長槍，命盤偏輸出，相關文字提到走鏢往事</td><td data-l="處理">待設計者確認</td></tr><tr id="g-02"><td data-l="編號">G-02</td><td data-l="既定設定">秦烈是獨立角色，使用長刀</td><td data-l="現況">GAME_DESIGN.md 原稱秦烈是歷史舊名。舊素材可能仍以此命名，不能直接當成新角色立繪</td><td data-l="處理">文件已更正，素材待確認</td></tr><tr id="g-03"><td data-l="編號">G-03</td><td data-l="既定設定">製造紫色機率 10%、金色 1%</td><td data-l="現況">紫色 5%、金色 1%</td><td data-l="處理">待設計者確認</td></tr><tr id="g-04"><td data-l="編號">G-04</td><td data-l="既定設定">紫色、金色裝備有套裝特效</td><td data-l="現況">紫色套裝與橙色特效，金色沒有</td><td data-l="處理">待設計者確認</td></tr><tr id="g-05"><td data-l="編號">G-05</td><td data-l="既定設定">俠客切磋是一對一戰鬥，每日最多 3 次</td><td data-l="現況">未製作。ROADMAP.md 所稱「切磋不在當前範圍」列在多人戰鬥項目，指玩家之間</td><td data-l="處理">開工前確認俠客切磋的對象是 NPC</td></tr><tr id="g-06"><td data-l="編號">G-06</td><td data-l="既定設定">攻擊被剋的屬性時，傷害降低</td><td data-l="現況">只有剋制增傷，沒有被剋減傷</td><td data-l="處理">待設計者確認</td></tr><tr id="g-07"><td data-l="編號">G-07</td><td data-l="既定設定">前後打出相生屬性即可增傷</td><td data-l="現況">必須由不同角色接續</td><td data-l="處理">待設計者確認</td></tr><tr id="g-08"><td data-l="編號">G-08</td><td data-l="既定設定">奇遇可由攜帶特定俠友觸發，並手動完成</td><td data-l="現況">只看命盤與地點。通關模式會自動選擇</td><td data-l="處理">併入 <a href="#d-08">D-08</a></td></tr><tr id="g-09"><td data-l="編號">G-09</td><td data-l="既定設定">每日對同一好友只能增加 1 點人緣</td><td data-l="現況">每次借用都增加人緣，只限制借用者每日共 3 次</td><td data-l="處理">待設計者確認</td></tr></tbody></table><p class="raw"><a href="md/DECISIONS.md">看這頁的 md 原文</a></p></article>
+</main>
+</div>
+<footer><div>
+<h2>給 agent 讀取</h2>
+<p>不執行網頁程式也能讀到本頁全文。要一次取得所有原文，讀 <a href="llms-full.txt">llms-full.txt</a>；只看目錄，讀 <a href="llms.txt">llms.txt</a>。</p>
+<ul><li><a href="md/README.md">README.md</a>　開始閱讀</li><li><a href="md/STORY.md">STORY.md</a>　主線劇情</li><li><a href="md/CHARACTERS.md">CHARACTERS.md</a>　角色</li><li><a href="md/SECTS.md">SECTS.md</a>　門派</li><li><a href="md/MARTIAL_ARTS.md">MARTIAL_ARTS.md</a>　武學</li><li><a href="md/CASES.md">CASES.md</a>　查案</li><li><a href="md/GAMEPLAY.md">GAMEPLAY.md</a>　玩法</li><li><a href="md/SYSTEMS.md">SYSTEMS.md</a>　現行系統</li><li><a href="md/DIRECTION.md">DIRECTION.md</a>　開發方向</li><li><a href="md/DECISIONS.md">DECISIONS.md</a>　待決事項</li></ul>
+</div></footer>
+<script>{
+const root=document.documentElement,hero=document.querySelector('.hero'),nav=document.querySelector('nav'),box=document.getElementById('search'),found=document.getElementById('found')
+const pages=[...document.querySelectorAll('article')]
+root.classList.add('js')
+function show(){
+ const id=location.hash.slice(1)||'home',at=document.getElementById(id),page=at?.closest('article')||pages[0]
+ root.classList.remove('finding')
+ pages.forEach(p=>p.classList.toggle('on',p===page))
+ hero.hidden=page!==pages[0];hero.style.display=hero.hidden?'none':''
+ for(const a of nav.children){
+  const on=a.hash==='#'+page.id
+  if(on){a.setAttribute('aria-current','page');nav.scrollLeft=a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')
+ }
+ if(at&&at!==page)at.scrollIntoView();else scrollTo(0,0)
+}
+addEventListener('hashchange',()=>{box.value='';show()})
+// 再點目前章節時網址不變，仍要離開搜尋結果。
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&!a.dataset.n){box.value='';if(a.hash===location.hash)show()}})
+const blocks=pages.flatMap(p=>[...p.querySelectorAll('h2,h3,p:not(.raw),li,tbody tr,blockquote')].map(el=>({el,p,text:[...(el.cells||[el])].map(c=>c.textContent.trim()).filter(Boolean).join('　')})))
+let hits=[]
+function find(){
+ const q=box.value.trim().toLowerCase()
+ if(!q)return show()
+ hits=blocks.filter(b=>b.text.toLowerCase().includes(q))
+ root.classList.add('finding');found.replaceChildren()
+ const h=document.createElement('h2');h.textContent=hits.length?'找到 '+hits.length+' 筆':'找不到「'+box.value.trim()+'」';h.style.marginTop=0;found.append(h)
+ hits.slice(0,80).forEach((b,n)=>{
+  const a=document.createElement('a'),s=document.createElement('small'),i=b.text.toLowerCase().indexOf(q),from=Math.max(0,i-30),m=document.createElement('mark')
+  a.href='#'+b.p.id;a.dataset.n=n;s.textContent=b.p.dataset.title;m.textContent=b.text.slice(i,i+q.length)
+  a.append(s,(from?'…':'')+b.text.slice(from,i),m,b.text.slice(i+q.length,i+110)+(b.text.length>i+110?'…':''));found.append(a)
+ })
+ scrollTo(0,0)
+}
+box.addEventListener('input',find)
+found.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(!a)return
+ e.preventDefault();const b=hits[a.dataset.n];box.value=''
+ history.replaceState(null,'','#'+b.p.id);show()
+ document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));b.el.classList.add('hit');b.el.scrollIntoView({block:'center'})
+})
+show()
+}</script>
+</body>
+</html>

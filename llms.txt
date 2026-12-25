@@ -1,0 +1,20 @@
+# 俠 ╳ 道 設定集
+
+> 武俠放置遊戲的世界觀、劇情、角色與玩法設定。「既定」照做，「提案」與待決事項未經設計者同意不得當成答案。
+
+## 文件
+
+- [設定集](https://eastjin7.github.io/Wuxia-X-Way-Design/md/README.md)
+- [主線劇情](https://eastjin7.github.io/Wuxia-X-Way-Design/md/STORY.md)
+- [角色](https://eastjin7.github.io/Wuxia-X-Way-Design/md/CHARACTERS.md)
+- [門派](https://eastjin7.github.io/Wuxia-X-Way-Design/md/SECTS.md)
+- [武學](https://eastjin7.github.io/Wuxia-X-Way-Design/md/MARTIAL_ARTS.md)
+- [查案](https://eastjin7.github.io/Wuxia-X-Way-Design/md/CASES.md)
+- [玩法](https://eastjin7.github.io/Wuxia-X-Way-Design/md/GAMEPLAY.md)
+- [現行系統](https://eastjin7.github.io/Wuxia-X-Way-Design/md/SYSTEMS.md)
+- [開發方向](https://eastjin7.github.io/Wuxia-X-Way-Design/md/DIRECTION.md)
+- [待決事項](https://eastjin7.github.io/Wuxia-X-Way-Design/md/DECISIONS.md)
+
+## 一次讀完
+
+- [全部文件](https://eastjin7.github.io/Wuxia-X-Way-Design/llms-full.txt)
