@@ -1,5 +1,9 @@
 # 設定集
 
+> 江湖所遇，皆成吾道。
+>
+> Every encounter shapes your Way.
+
 [專案入口](https://github.com/EastJin7/Wuxia-X-Way/blob/main/README.md) · [協作規則](https://github.com/EastJin7/Wuxia-X-Way/blob/main/AGENTS.md)
 
 《俠 ╳ 道》的世界觀、劇情、角色與玩法設定，供所有 agent 與協作者共用。遊戲程式怎麼運作，看根目錄的文件；這裡說明設計者想做成什麼。
