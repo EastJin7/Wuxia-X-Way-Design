@@ -2,7 +2,7 @@
 
 [設定集入口](README.md) · [開發方向](DIRECTION.md) · [遊戲設計](https://github.com/EastJin7/Wuxia-X-Way/blob/main/GAME_DESIGN.md)
 
-三十六區的大地圖、小地圖與場景。地圖內容由設計站直接讀取遊戲產生，改動合併到 `main` 後會自動更新，不必修改這一頁。
+三十六區的大地圖、小地圖與場景，以及每日秘境與建築內景。地圖內容由設計站直接讀取遊戲產生，改動合併到 `main` 後會自動更新，不必修改這一頁。
 
 | 想改什麼 | 改哪裡 |
 |---|---|
@@ -11,6 +11,9 @@
 | 小地圖節點位置與連線 | [00-core.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/00-core.js) 的 xy、edges |
 | 大地圖底圖 | [atlas-ink.webp](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/assets/atlas-ink.webp) |
 | 各區場景與濾鏡 | [12-view.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/12-view.js) 的 art24。臨川使用 studio/songfeng.webp 與 studio/linchuan |
+| 秘境的地點、敵人、等級 | [66-realm.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/66-realm.js)。場景在 12-view.js 的 art24 |
+| 建築入口與開放條件 | [30-town.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/30-town.js) 的 village |
+| 建築內景圖 | [assets](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/assets/) 的 sky-town、tavern、clinic、pawnshop、smithy |
 
 ## 大地圖
 
@@ -556,3 +559,47 @@
 | 6 | 星隕洞 | 天外洞蝠 | 野獸 | 110 | 3 |
 | 7 | 雲階側 | 雲貓 | 野獸 | 106 | 1 |
 | 8 | 雲盡峰 | 星紋豹 | 野獸 | 109 | 2、4 |
+
+## 每日秘境
+
+敵人等級依所選階數，第 1 階最高 20 級，第 2 階最高 40 級，依此類推，不超過主角等級。
+
+### 探洞秘境
+
+逐節探洞，尋找寶箱與淬鍊符材。
+
+| 波次 | 地點 | 敵人 |
+|---|---|---|
+| 1 | 洞口 | 守穴凶狼 |
+| 2 | 暗河 | 伏岩蛇 |
+| 3 | 石窟 | 玄窟巨熊 |
+
+### 護鏢秘境
+
+槍法首式、棍法第二式嘲諷四秒，護盾可保護鏢車。守住三波獲經驗與銅錢。
+
+| 波次 | 地點 | 敵人 |
+|---|---|---|
+| 1 | 鏢車 | 攔路刀客 |
+| 2 | 隘口 | 伏道悍匪 |
+| 3 | 營門 | 劫鏢首領 |
+
+### 元素秘境
+
+獵取靈獸，取得屬性悟丹及輔石。可選屬性：無、木、火、土、金、水。
+
+| 波次 | 地點 | 敵人 |
+|---|---|---|
+| 1 | 林徑 | 所選屬性靈獸 |
+| 2 | 靈泉 | 所選屬性靈獸 |
+| 3 | 獸巢 | 所選屬性靈獸 |
+
+## 建築內景
+
+| 建築 | 所在聚落 |
+|---|---|
+| 客棧一樓 | 村、鎮 |
+| 客棧客房 | 村、鎮 |
+| 醫館／百草堂 | 村、鎮 |
+| 當鋪 | 鎮，主角 20 級起 |
+| 鍛造鋪 | 鎮 |
