@@ -42,6 +42,8 @@
 - [桃溪兄弟 · 二哥 · 結義臺](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/cb77ec883a762ea82164.webp)
 - [桃溪兄弟 · 三弟 · 結義臺](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/8a13da139b3e9c3f983b.webp)
 - [花二娘 · 緋雲莊](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/5c8cdd6a047c0936499d.webp)
+- [花二娘 · 左護衛 · 緋雲莊](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/bfbda492e13676fd19e4.webp)
+- [花二娘 · 右護衛 · 緋雲莊](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/156bba99677182c0a14c.webp)
 - [桃溪洞蝠 · 桃源隙](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/61c4e4c348a7ebc6580e.webp)
 - [赤背豕 · 飛花坪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/6188757c4226ac069c01.webp)
 - [獠牙山豬 · 桃源山](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/7c6e4f427a615b857913.webp)
