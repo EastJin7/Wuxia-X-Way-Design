@@ -7,6 +7,7 @@
 - [設定集](https://eastjin7.github.io/Wuxia-X-Way-Design/md/README.md)
 - [主線劇情](https://eastjin7.github.io/Wuxia-X-Way-Design/md/STORY.md)
 - [角色](https://eastjin7.github.io/Wuxia-X-Way-Design/md/CHARACTERS.md)
+- [敵人](https://eastjin7.github.io/Wuxia-X-Way-Design/md/ENEMIES.md)
 - [門派](https://eastjin7.github.io/Wuxia-X-Way-Design/md/SECTS.md)
 - [武學](https://eastjin7.github.io/Wuxia-X-Way-Design/md/MARTIAL_ARTS.md)
 - [查案](https://eastjin7.github.io/Wuxia-X-Way-Design/md/CASES.md)
