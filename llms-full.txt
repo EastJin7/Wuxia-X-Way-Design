@@ -195,16 +195,16 @@
 ### 人物立繪
 
 - [方玖 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/c82c976a7b46f591da3a.webp)
+- [晏清辭 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/a6bf63e6230f682e4078.webp)
 - [沈清塵（年輕） · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/2f282636572ef740619d.webp)
 - [沈行舟 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/72b5645cfff7ee311c0a.webp)
 - [沐南塵 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/ae0b2d9f0da6b7a2d7aa.webp)
 - [趙晚晴 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/80127f1bb74570243e21.webp)
-- [晏清辭 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/b31c5f0137734d2e800c.webp)
 
 ### 我方戰鬥立繪
 
 - [沈行舟 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/238d6ab874ee08573d67.webp)
-- [晏清辭 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/e353051792e8d943af7d.webp)
+- [晏清辭 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/fc17a97b6cd280586ece.webp)
 - [趙晚晴 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/9ae9717f00da18a08c1b.webp)
 - [沈清塵（年輕） · 戰鬥背影](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/9c1bbda141d9f0f03ba1.webp)
 - [沈行舟 · 戰鬥背影](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/06a579d49397ca08eba1.webp)
@@ -372,7 +372,7 @@
 | 鎮山棍 | 四式分別為全隊減傷、護盾、嘲諷、群體暈眩 | 同名（k16）。目前四式都架盾，第二、四式震懾，第二式僅在護送時嘲諷 |
 | 伏魔棍 | 一式嘲諷，並有群體控制 | 無 |
 | 伏虎拳 | 近距離單體，傷害較低，每式都有暈眩 | 同名（k17）。目前第二至四式震懾 |
-| 排雲掌 | 遠距離單體掌風，第四式群體 | 同名（k19）。目前是貼身單體，第二至四式震懾 |
+| 排雲掌 | 遠距離單體掌風，第四式群體 | 同名（k19）。遠程掌風，第四式群體，第二至四式震懾主目標 |
 | 鳳凰槍 | 每招都要蓄勢並消耗自身氣血，造成群體傷害。氣血越低傷害越高 | 無。相近：破軍槍（k20）的殘血增傷 |
 | 橫江槍 | 橫掃全場，鄰敵承受 72% 傷害。一式提升自身防禦並嘲諷 | 同名（k23）。橫掃相符，末式另有震懾，沒有防禦與嘲諷式 |
 | 燎原槍 | 效果未寫 | 無 |
@@ -518,7 +518,7 @@
 | 鎮山棍 k16 | 磐石〔土〕、橫掃〔木〕、金鐘〔金〕、震地伏魔〔土〕 | 為全隊架盾 10 秒，第二、四式可震懾全體。 |
 | 伏虎拳 k17 | 崩拳〔土〕、擒拿〔金〕、破勢〔火〕、虎嘯山林〔木〕 | 近距擒拿，第二至第四式可震懾單一敵人。 |
 | 長河劍 k18 | 劍風〔水〕、潮生〔木〕、捲浪〔水〕、江海同流〔金〕 | 限定太陰心法（陰屬內功）。蓄力 1～3 秒，中距離劍氣橫掃，副目標承受 72% 傷害。 |
-| 排雲掌 k19 | 拂雲〔木〕、截脈〔水〕、震掌〔土〕、雲海翻騰〔火〕 | 貼身掌擊，第二至第四式可震懾。 |
+| 排雲掌 k19 | 拂雲〔木〕、截脈〔水〕、震掌〔土〕、雲海翻騰〔火〕 | 遠程掌風，末式橫掃全體，第二至第四式可震懾主目標。 |
 | 破軍槍 k20 | 血戰〔火〕、突圍〔土〕、逆流〔火〕、破釜沉舟〔金〕 | 氣血越低傷害越高，末式可震懾敵人。 |
 | 飛燕劍 k21 | 掠水〔木〕、翻飛〔金〕、銜泥〔水〕、穿雲〔金〕 | 單體快劍，施放後下次行動提早 45%。 |
 | 諸子劍 k22 | 疊影〔水〕、雙星〔木〕、連珠〔金〕、三疊浪〔水〕 | 連擊同一敵人四、六、八、九次。每擊傷害較低，命中回復逐擊觸發。 |

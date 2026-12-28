@@ -55,16 +55,16 @@
 ### 人物立繪
 
 - [方玖 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/c82c976a7b46f591da3a.webp)
+- [晏清辭 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/a6bf63e6230f682e4078.webp)
 - [沈清塵（年輕） · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/2f282636572ef740619d.webp)
 - [沈行舟 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/72b5645cfff7ee311c0a.webp)
 - [沐南塵 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/ae0b2d9f0da6b7a2d7aa.webp)
 - [趙晚晴 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/80127f1bb74570243e21.webp)
-- [晏清辭 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/b31c5f0137734d2e800c.webp)
 
 ### 我方戰鬥立繪
 
 - [沈行舟 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/238d6ab874ee08573d67.webp)
-- [晏清辭 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/e353051792e8d943af7d.webp)
+- [晏清辭 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/fc17a97b6cd280586ece.webp)
 - [趙晚晴 · 斜前方戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/9ae9717f00da18a08c1b.webp)
 - [沈清塵（年輕） · 戰鬥背影](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/9c1bbda141d9f0f03ba1.webp)
 - [沈行舟 · 戰鬥背影](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/06a579d49397ca08eba1.webp)
