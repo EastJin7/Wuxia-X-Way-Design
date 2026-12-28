@@ -54,8 +54,8 @@
 
 ### 人物立繪
 
-- [方玖 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/c82c976a7b46f591da3a.webp)
-- [晏清辭 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/a6bf63e6230f682e4078.webp)
+- [方玖 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/f93221451fd61c966bbe.webp)
+- [晏清辭 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/1b4d61cd0b58c0502a94.webp)
 - [沈清塵（年輕） · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/2f282636572ef740619d.webp)
 - [沈行舟 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/72b5645cfff7ee311c0a.webp)
 - [沐南塵 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/ae0b2d9f0da6b7a2d7aa.webp)
