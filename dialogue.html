@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下山買酒 · 雙人對話預覽</title>
+<style>
+body{margin:0;background:#191715}
+button{position:relative;display:block;width:100%;height:100vh;height:100dvh;overflow:hidden;border:none;padding:0;background:linear-gradient(#24190b22,#130d0933),url("portraits/be59399c3995308a34de.webp") center/cover;color:#fff8df;cursor:pointer;text-align:left;font:18px/1.7 "Noto Serif TC","Microsoft JhengHei",serif}
+img{position:absolute;bottom:0;width:min(44%,63dvh);transition:filter .22s;left:2.5%}
+/* 以沈行舟為基準，從底部等比縮放，保留角色視線高度差。 */
+img{transform-origin:bottom center;transform:scaleX(var(--flip,1)) scale(var(--size,1))}
+img[alt="沐南塵"]{--size:1.035}
+img[alt="趙晚晴"]{--size:.96}
+/* 晏清辭原圖眼線至下巴約 140px，沈行舟約 164px。放大後下移以維持眼線。 */
+img[alt="晏清辭"]{--size:1.15;translate:0 17%}
+img:nth-of-type(2){left:auto;right:2.5%;--flip:-1}
+[data-turn="0"] img:nth-of-type(2),[data-turn="1"] img:first-of-type{filter:brightness(.68) saturate(.72)}
+/* 對齊 20-town-tavern.css 的 .words 與 #tavern .welcome12 */
+section{position:absolute;left:3%;width:94%;bottom:2%;box-sizing:border-box;min-height:calc(4lh + 32px);display:flex;align-items:center;padding:16px 44px 14px 18px;background:#191711ed;border:1px solid #ab905f;color:#f0dfbd}
+b{position:absolute;top:0;left:4%;transform:translateY(-80%);padding:0 1.5em;background:#462f26;border:1px solid #ab905f;color:#ffe4ac;font-size:22px}
+[data-turn="1"] b{left:auto;right:4%}
+section span{white-space:pre-line}
+section:after{content:"▾";position:absolute;right:16px;bottom:10px;color:#dfc28e}
+@media(max-width:700px){section{font-size:16px;padding:14px 30px 12px 14px}b{font-size:18px}}
+@media(max-aspect-ratio:1/1){
+ img{width:min(56%,54dvh);left:-10%;bottom:calc(2% + 94px);mask-image:linear-gradient(black 0 calc(100% - 40px),transparent)}
+ img:nth-of-type(2){right:-10%}
+}</style>
+<button type="button" aria-label="下一句" data-turn="0">
+<img alt="沐南塵" src="portraits/d72b1922ff64084b8391.webp">
+<img alt="沈行舟" src="portraits/527a65aa4e3355d0d70c.webp">
+<section aria-live="polite"><b></b><span></span></section>
+</button>
+<script>
+// 依序章分場編寫的展示台詞，未接入正式劇情。
+const lines = [
+ [0,'行舟，今日你下山一趟，替為師打壺酒來。'],
+ [1,'下山？師父，您從前連山腳都不許我去。'],
+ [0,'這回准你去。記住，去臨江村，買一壺臨江醉。'],
+ [1,'好！我去去就回。']
+]
+const stage=document.querySelector('button')
+const sources = {
+ '沐南塵': stage.children[0].src,
+ '沈行舟': stage.children[1].src,
+ '晏清辭': 'portraits/bd9502ea445a96cfe138.webp',
+ '趙晚晴': 'portraits/b994107b1ed22edb4932.webp'
+}
+const partner = new URLSearchParams(location.search).get('partner')
+if (['沈行舟','沐南塵','晏清辭'].includes(partner)) {
+ const [left,right]=stage.querySelectorAll('img')
+ for(const [img,name] of [[left,'趙晚晴'],[right,partner]]){
+  img.alt=name
+  img.src=sources[name]
+ }
+ if(partner==='晏清辭')right.style.setProperty('--flip','1')
+ document.title='趙晚晴與'+partner+' · 雙人對話預覽'
+ lines.splice(0,lines.length,[0,'稍等，我有話想問你。'],[1,'嗯，你說。'])
+}
+let index=0
+function show(){
+ const [turn,text]=lines[index]
+ stage.dataset.turn=turn
+ stage.querySelector('b').textContent=stage.querySelectorAll('img')[turn].alt
+ stage.querySelector('span').textContent=text
+}
+stage.onclick=()=>{index=(index+1)%lines.length;show()}
+show()
+</script>
+</html>

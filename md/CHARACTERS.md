@@ -11,7 +11,7 @@
 | 角色 | 預設武器 | 既定設定 | 羈絆核心提案 |
 |---|---|---|---|
 | 主角（玩家命名） | 劍 | 16 歲。太極體質。與師父住在蒼穹村山頂邊的一處陋居，現用劍法是[落雨劍](MARTIAL_ARTS.md#主角的劍法既定2026-12-27)。沐南塵的養子，沐南塵即沈清塵。為尋找殺師仇人而下山，會一套能快速習得各種武學的心法 | 無 |
-| 蘇珞 | 手甲 | 研究陣法與機關。身形嬌小，雙馬尾，非常傲氣，動不動就要主角交出銅錢 | 銅錢是研究經費，也是安全感。傲氣掩飾不被認可。走夥伴或兄妹情誼，不走戀愛 |
+| 蘇珞 | 手甲 | 研究陣法與機關。身形嬌小，單側編辮，非常傲氣，動不動就要主角交出銅錢 | 銅錢是研究經費，也是安全感。傲氣掩飾不被認可。走夥伴或兄妹情誼，不走戀愛 |
 | 令狐霏 | 劍 | 武當弟子。一柄劍，一襲白衣。高冷的大師姊，不苟言笑，待人淡漠而保持距離 | 淡漠是自保。從糾正劍招、沉默共茶，到主動邀請同行 |
 | 晏清辭 | 暗器 | 沉默寡言，聯絡主角並提議協助門派復興。真實身分是天隱門門徒，**劇情揭露前不得透露** | 利用與真心。揭露前欲言又止，之後面對原諒與自我選擇 |
 | 方玖 | 未設定，見 [D-16](DECISIONS.md) | 性格爽朗，實則心思細膩，說話經常意有所指，對江湖情勢瞭若指掌。真實身分是浮煙閣閣主，**劇情揭露前不得透露**。靠近主角是覺得很有趣，也藉此精進浮煙閣的反偵查能力。會在某個章節展現高超實力，拯救主角 | 待重擬。舊提案「只信銀錢」與新設定不合，已移除 |
@@ -59,7 +59,19 @@
 - [沈清塵（年輕） · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/2f282636572ef740619d.webp)
 - [沈行舟 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/72b5645cfff7ee311c0a.webp)
 - [沐南塵 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/ae0b2d9f0da6b7a2d7aa.webp)
+- [蘇珞 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/b49ba5557d60d348badb.webp)
 - [趙晚晴 · 立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/80127f1bb74570243e21.webp)
+
+### 角色設定圖
+
+- [晏無師 · 天隱門門主 · 立繪與戰鬥](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/1668f1880cc5c41e27e8.webp)
+
+### 對話立繪
+
+- [晏清辭 · 對話立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/bd9502ea445a96cfe138.webp)
+- [沈行舟 · 對話立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/527a65aa4e3355d0d70c.webp)
+- [沐南塵 · 對話立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/d72b1922ff64084b8391.webp)
+- [趙晚晴 · 對話立繪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/b994107b1ed22edb4932.webp)
 
 ### 我方戰鬥立繪
 
