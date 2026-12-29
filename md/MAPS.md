@@ -6,14 +6,14 @@
 
 | 想改什麼 | 改哪裡 |
 |---|---|
-| 地名、敵人、等級 | 設計端的「探索」「怪物分佈」，存於 [data.json](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\data.json) |
-| 大地圖位置、驛路、單向路線、封閉山道 | [20-world.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\js\20-world.js) 的 atlasPoints、atlasRoads、atlasOneWay、passOpen |
-| 小地圖節點位置與連線 | [00-core.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\js\00-core.js) 的 xy、edges |
-| 大地圖底圖 | [atlas-ink.webp](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\assets\atlas-ink.webp) |
-| 各區場景與濾鏡 | [12-view.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\js\12-view.js) 的 art24。臨江使用 studio/songfeng.webp 與 studio/linchuan |
-| 秘境的地點、敵人、等級 | [66-realm.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\js\66-realm.js)。場景在 12-view.js 的 art24 |
-| 建築入口與開放條件 | [30-town.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\js\30-town.js) 的 village |
-| 建築內景圖 | [assets](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\assets\) 的 sky-town、tavern、clinic、pawnshop、smithy |
+| 地名、敵人、等級 | 設計端的「探索」「怪物分佈」，存於 [data.json](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/data.json) |
+| 大地圖位置、驛路、單向路線、封閉山道 | [20-world.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/20-world.js) 的 atlasPoints、atlasRoads、atlasOneWay、passOpen |
+| 小地圖節點位置與連線 | [00-core.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/00-core.js) 的 xy、edges |
+| 大地圖底圖 | [atlas-ink.webp](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/assets/atlas-ink.webp) |
+| 各區場景與濾鏡 | [12-view.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/12-view.js) 的 art24。臨江使用 studio/songfeng.webp 與 studio/linchuan |
+| 秘境的地點、敵人、等級 | [66-realm.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/66-realm.js)。場景在 12-view.js 的 art24 |
+| 建築入口與開放條件 | [30-town.js](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/js/30-town.js) 的 village |
+| 建築內景圖 | [assets](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/assets/) 的 sky-town、tavern、clinic、pawnshop、smithy |
 
 ## 大地圖
 

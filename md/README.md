@@ -24,7 +24,7 @@
 | 先做什麼、不做什麼 | [開發方向](DIRECTION.md) | 全部 |
 | 還沒定案或互相衝突的事 | [待決事項](DECISIONS.md) | 全部 |
 
-工作包定義在 [模組分工](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio\src\MODULES.md)。
+工作包定義在 [模組分工](https://github.com/EastJin7/Wuxia-X-Way/blob/main/studio/src/MODULES.md)。
 
 ## 標記
 
