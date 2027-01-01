@@ -47,3 +47,17 @@
 - [桃溪洞蝠 · 桃源隙](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/61c4e4c348a7ebc6580e.webp)
 - [赤背豕 · 飛花坪](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/6188757c4226ac069c01.webp)
 - [獠牙山豬 · 桃源山](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/7c6e4f427a615b857913.webp)
+
+### 斷垣敵人
+
+- [荒原犬 · 預留，尚未配置出沒地點](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/315a5f0698a2b750275a.webp)
+- [斷垣灰狼 · 殘磚道](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/41ac93f01800d9db043f.webp)
+- [斷垣灰狼 · 缺月壇](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/41ac93f01800d9db043f.webp)
+- [斷垣灰狼 · 斷垣山谷](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/41ac93f01800d9db043f.webp)
+- [夏民 · 折旗坡](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/262d5b59e0f3a335c681.webp)
+- [燕殘鋒 · 廢城樓](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/9f383bab207908ebee91.webp)
+- [燕殘鋒 · 左護衛 · 廢城樓](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/72a0432d27ff24cbeedc.webp)
+- [燕殘鋒 · 右護衛 · 廢城樓](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/34c534cb402d793d2490.webp)
+- [斷垣洞蝠 · 枯井穴](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/61c4e4c348a7ebc6580e.webp)
+- [逃兵 · 殘瓦巷](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/48221660cbc0511a5be0.webp)
+- [破城灰狼 · 斷牆窟](https://eastjin7.github.io/Wuxia-X-Way-Design/portraits/524da2323821e28f5d3f.webp)
